@@ -1,4 +1,3 @@
-```tsx
 import {
   ArrowDownRight,
   ChevronLeft,
@@ -10,7 +9,8 @@ import { useEffect, useState } from 'react';
 
 const BASE_URL = import.meta.env.BASE_URL;
 
-const INFOGRAPHIC_IMAGE = `${BASE_URL}assets/aistudio/image_64ae60e7.png`;
+const INFOGRAPHIC_IMAGE =
+  BASE_URL + 'assets/aistudio/image_64ae60e7.png';
 
 const PROJECT_GOALS = [
   'Giới thiệu những ứng dụng phổ biến của AI trong học tập đại học.',
@@ -229,7 +229,7 @@ const EVIDENCE_SCREENSHOTS: LightboxItem[] = [
     title: 'Canva – Tham khảo mẫu thiết kế',
     caption:
       'Tìm kiếm mẫu thiết kế và ý tưởng bố cục cho chủ đề ứng dụng AI trong sáng tạo nội dung số trên Canva.',
-    image: `${BASE_URL}assets/aistudio/image_c9a99d64.png`,
+    image: BASE_URL + 'assets/aistudio/image_c9a99d64.png',
     alt: 'Ảnh chụp giao diện tìm kiếm mẫu thiết kế Canva về ứng dụng AI trong giáo dục',
   },
   {
@@ -237,7 +237,7 @@ const EVIDENCE_SCREENSHOTS: LightboxItem[] = [
     title: 'Dreamina AI (CapCut) – Hỗ trợ nội dung sáng tạo',
     caption:
       'Sử dụng Dreamina AI trên nền tảng CapCut để đặt câu hỏi phân tích vai trò và giới hạn của AI trong quá trình sáng tạo.',
-    image: `${BASE_URL}assets/aistudio/image_dd3ebca1.png`,
+    image: BASE_URL + 'assets/aistudio/image_dd3ebca1.png',
     alt: 'Ảnh chụp giao diện Dreamina AI của CapCut phân tích vai trò của AI trong sáng tạo',
   },
   {
@@ -245,7 +245,7 @@ const EVIDENCE_SCREENSHOTS: LightboxItem[] = [
     title: 'ChatGPT – Hỗ trợ hoàn thiện báo cáo',
     caption:
       'Sử dụng ChatGPT hỗ trợ tổng hợp bài học kinh nghiệm và phần kết luận cho báo cáo sáng tạo nội dung số.',
-    image: `${BASE_URL}assets/aistudio/image_0540ae6a.png`,
+    image: BASE_URL + 'assets/aistudio/image_0540ae6a.png',
     alt: 'Ảnh chụp giao diện ChatGPT hiển thị báo cáo sáng tạo nội dung',
   },
 ];
@@ -500,10 +500,19 @@ export function LessonFiveSection({
                 </thead>
                 <tbody className="divide-y divide-[#f5ece0]/12">
                   {CONTENT_IDEAS.map((row) => (
-                    <tr key={row.type} className="transition-colors hover:bg-[#f5ece0]/[0.035]">
-                      <td className="py-3 pr-3 font-medium text-[#f5ece0]">{row.type}</td>
-                      <td className="px-3 py-3 text-[#f5ece0]/80">{row.idea}</td>
-                      <td className="py-3 pl-3 text-[#f5ece0]/75">{row.purpose}</td>
+                    <tr
+                      key={row.type}
+                      className="transition-colors hover:bg-[#f5ece0]/[0.035]"
+                    >
+                      <td className="py-3 pr-3 font-medium text-[#f5ece0]">
+                        {row.type}
+                      </td>
+                      <td className="px-3 py-3 text-[#f5ece0]/80">
+                        {row.idea}
+                      </td>
+                      <td className="py-3 pl-3 text-[#f5ece0]/75">
+                        {row.purpose}
+                      </td>
                     </tr>
                   ))}
                 </tbody>
@@ -512,12 +521,18 @@ export function LessonFiveSection({
           </div>
 
           <div>
-            <h5 className="text-sm font-semibold text-[#f5ece0]">3. Công cụ sử dụng</h5>
+            <h5 className="text-sm font-semibold text-[#f5ece0]">
+              3. Công cụ sử dụng
+            </h5>
             <div className="mt-3 grid grid-cols-1 gap-6 border-y border-[#f5ece0]/14 py-5 md:grid-cols-3">
               {TOOLS_USED.map((tool) => (
                 <div key={tool.name}>
-                  <p className="font-[family-name:var(--font-mono)] text-xs font-medium text-[#f5ece0]">{tool.name}</p>
-                  <p className="mt-1.5 text-sm leading-relaxed text-[#f5ece0]/76">{tool.description}</p>
+                  <p className="font-[family-name:var(--font-mono)] text-xs font-medium text-[#f5ece0]">
+                    {tool.name}
+                  </p>
+                  <p className="mt-1.5 text-sm leading-relaxed text-[#f5ece0]/76">
+                    {tool.description}
+                  </p>
                 </div>
               ))}
             </div>
@@ -538,10 +553,19 @@ export function LessonFiveSection({
                 </thead>
                 <tbody className="divide-y divide-[#f5ece0]/12">
                   {SCHEDULE.map((row) => (
-                    <tr key={row.day} className="transition-colors hover:bg-[#f5ece0]/[0.035]">
-                      <td className="whitespace-nowrap py-3 pr-3 font-[family-name:var(--font-mono)] text-xs text-[#f5ece0]/88">{row.day}</td>
-                      <td className="px-3 py-3 text-[#f5ece0]/82">{row.task}</td>
-                      <td className="py-3 pl-3 text-[#f5ece0]/74">{row.output}</td>
+                    <tr
+                      key={row.day}
+                      className="transition-colors hover:bg-[#f5ece0]/[0.035]"
+                    >
+                      <td className="whitespace-nowrap py-3 pr-3 font-[family-name:var(--font-mono)] text-xs text-[#f5ece0]/88">
+                        {row.day}
+                      </td>
+                      <td className="px-3 py-3 text-[#f5ece0]/82">
+                        {row.task}
+                      </td>
+                      <td className="py-3 pl-3 text-[#f5ece0]/74">
+                        {row.output}
+                      </td>
                     </tr>
                   ))}
                 </tbody>
@@ -572,28 +596,36 @@ export function LessonFiveSection({
                 thức.
               </p>
               <p>
-                <span className="font-semibold text-[#f5ece0]">Thứ nhất, AI hỗ trợ tìm kiếm và tổng hợp thông tin.</span>{' '}
+                <span className="font-semibold text-[#f5ece0]">
+                  Thứ nhất, AI hỗ trợ tìm kiếm và tổng hợp thông tin.
+                </span>{' '}
                 Các công cụ AI có thể giúp sinh viên tóm tắt tài liệu dài, hệ
                 thống hóa kiến thức và tìm ra những nội dung quan trọng. Điều
                 này giúp tiết kiệm thời gian trong quá trình chuẩn bị bài học và
                 ôn tập.
               </p>
               <p>
-                <span className="font-semibold text-[#f5ece0]">Thứ hai, AI giúp giải thích những kiến thức phức tạp.</span>{' '}
+                <span className="font-semibold text-[#f5ece0]">
+                  Thứ hai, AI giúp giải thích những kiến thức phức tạp.
+                </span>{' '}
                 Khi gặp một khái niệm khó hiểu, sinh viên có thể yêu cầu AI giải
                 thích bằng ngôn ngữ đơn giản hơn, đưa ra ví dụ minh họa hoặc
                 hướng dẫn giải quyết vấn đề theo từng bước. Đây là phương pháp
                 hữu ích để hỗ trợ việc tự học.
               </p>
               <p>
-                <span className="font-semibold text-[#f5ece0]">Thứ ba, AI hỗ trợ luyện tập và kiểm tra kiến thức.</span>{' '}
+                <span className="font-semibold text-[#f5ece0]">
+                  Thứ ba, AI hỗ trợ luyện tập và kiểm tra kiến thức.
+                </span>{' '}
                 Sinh viên có thể yêu cầu AI tạo câu hỏi trắc nghiệm, bài tập
                 thực hành hoặc đề ôn tập dựa trên nội dung đã học. Qua đó, người
                 học có thể tự đánh giá mức độ hiểu bài và nhận biết những kiến
                 thức còn thiếu.
               </p>
               <p>
-                <span className="font-semibold text-[#f5ece0]">Thứ tư, AI hỗ trợ phát triển ý tưởng và nghiên cứu.</span>{' '}
+                <span className="font-semibold text-[#f5ece0]">
+                  Thứ tư, AI hỗ trợ phát triển ý tưởng và nghiên cứu.
+                </span>{' '}
                 AI có thể gợi ý chủ đề nghiên cứu, xây dựng dàn ý và đề xuất
                 hướng tiếp cận một vấn đề. Tuy nhiên, sinh viên cần tự đánh giá,
                 kiểm chứng và chịu trách nhiệm đối với nội dung sử dụng.
@@ -605,7 +637,9 @@ export function LessonFiveSection({
                 viên có thể mất đi khả năng tư duy độc lập và giải quyết vấn đề.
               </p>
               <p className="border-t border-[#f5ece0]/12 pt-3 text-[#f5ece0]/86">
-                <span className="font-semibold text-[#f5ece0]">Kết luận:</span>{' '}
+                <span className="font-semibold text-[#f5ece0]">
+                  Kết luận:
+                </span>{' '}
                 AI là một trợ lý học tập hữu ích nếu được sử dụng đúng cách.
                 Sinh viên cần chủ động học hỏi, kiểm chứng thông tin và xem AI
                 là công cụ hỗ trợ chứ không phải phương tiện thay thế hoàn toàn
@@ -630,10 +664,17 @@ export function LessonFiveSection({
               </p>
               <ol className="mt-5 divide-y divide-[#f5ece0]/12 border-y border-[#f5ece0]/12">
                 {INFOGRAPHIC_POINTS.map((point) => (
-                  <li key={point.index} className="flex items-start gap-3 py-3">
-                    <span className="font-[family-name:var(--font-mono)] text-xs text-[#f5ece0]/55 tabular-nums">{point.index}.</span>
+                  <li
+                    key={point.index}
+                    className="flex items-start gap-3 py-3"
+                  >
+                    <span className="font-[family-name:var(--font-mono)] text-xs text-[#f5ece0]/55 tabular-nums">
+                      {point.index}.
+                    </span>
                     <p className="text-sm leading-relaxed text-[#f5ece0]/82">
-                      <span className="font-semibold text-[#f5ece0]">{point.title}:</span>{' '}
+                      <span className="font-semibold text-[#f5ece0]">
+                        {point.title}:
+                      </span>{' '}
                       {point.detail}
                     </p>
                   </li>
@@ -671,7 +712,9 @@ export function LessonFiveSection({
                 </div>
                 <figcaption className="mt-2.5 flex items-center justify-between text-xs text-[#f5ece0]/62">
                   <span>Infographic Bài 5</span>
-                  <span className="font-[family-name:var(--font-mono)] text-[11px]">Nhấn để phóng to</span>
+                  <span className="font-[family-name:var(--font-mono)] text-[11px]">
+                    Nhấn để phóng to
+                  </span>
                 </figcaption>
               </button>
             </figure>
@@ -682,7 +725,9 @@ export function LessonFiveSection({
               3. Sản phẩm thứ ba: Video ngắn
             </h5>
             <p className="mt-2 text-sm text-[#f5ece0]/80">
-              <span className="font-semibold text-[#f5ece0]">Chủ đề video:</span>{' '}
+              <span className="font-semibold text-[#f5ece0]">
+                Chủ đề video:
+              </span>{' '}
               4 cách sử dụng AI để học tập hiệu quả hơn.{' '}
               <span className="ml-2 font-[family-name:var(--font-mono)] text-xs text-[#f5ece0]/62 tabular-nums">
                 Thời lượng dự kiến: 60–90 giây
@@ -700,11 +745,22 @@ export function LessonFiveSection({
                 </thead>
                 <tbody className="divide-y divide-[#f5ece0]/12">
                   {VIDEO_SCENES.map((row) => (
-                    <tr key={row.scene} className="align-top transition-colors hover:bg-[#f5ece0]/[0.035]">
-                      <td className="py-3.5 pr-3 font-medium text-[#f5ece0]">{row.scene}</td>
-                      <td className="whitespace-nowrap px-3 py-3.5 font-[family-name:var(--font-mono)] text-xs text-[#f5ece0]/70 tabular-nums">{row.duration}</td>
-                      <td className="px-3 py-3.5 text-[#f5ece0]/78">{row.visual}</td>
-                      <td className="py-3.5 pl-3 text-[#f5ece0]/82">{row.voiceover}</td>
+                    <tr
+                      key={row.scene}
+                      className="align-top transition-colors hover:bg-[#f5ece0]/[0.035]"
+                    >
+                      <td className="py-3.5 pr-3 font-medium text-[#f5ece0]">
+                        {row.scene}
+                      </td>
+                      <td className="whitespace-nowrap px-3 py-3.5 font-[family-name:var(--font-mono)] text-xs text-[#f5ece0]/70 tabular-nums">
+                        {row.duration}
+                      </td>
+                      <td className="px-3 py-3.5 text-[#f5ece0]/78">
+                        {row.visual}
+                      </td>
+                      <td className="py-3.5 pl-3 text-[#f5ece0]/82">
+                        {row.voiceover}
+                      </td>
                     </tr>
                   ))}
                 </tbody>
@@ -729,8 +785,12 @@ export function LessonFiveSection({
           <div className="grid grid-cols-1 gap-6 border-y border-[#f5ece0]/14 py-5 md:grid-cols-3">
             {TRELLO_COLUMNS.map((col) => (
               <div key={col.name}>
-                <p className="font-[family-name:var(--font-mono)] text-xs font-medium text-[#f5ece0]">{col.name}</p>
-                <p className="mt-1.5 text-sm leading-relaxed text-[#f5ece0]/76">{col.detail}</p>
+                <p className="font-[family-name:var(--font-mono)] text-xs font-medium text-[#f5ece0]">
+                  {col.name}
+                </p>
+                <p className="mt-1.5 text-sm leading-relaxed text-[#f5ece0]/76">
+                  {col.detail}
+                </p>
               </div>
             ))}
           </div>
@@ -747,7 +807,9 @@ export function LessonFiveSection({
             VI. Đánh giá quá trình thực hiện
           </h4>
           <div className="max-w-4xl">
-            <h5 className="text-sm font-semibold text-[#f5ece0]">1. Những thuận lợi</h5>
+            <h5 className="text-sm font-semibold text-[#f5ece0]">
+              1. Những thuận lợi
+            </h5>
             <div className="mt-2 space-y-2.5 text-sm leading-relaxed text-[#f5ece0]/80">
               <p>
                 Trong quá trình thực hiện, nhóm nhận thấy các công cụ sáng tạo
@@ -765,19 +827,27 @@ export function LessonFiveSection({
           </div>
 
           <div>
-            <h5 className="text-sm font-semibold text-[#f5ece0]">2. Những khó khăn và thách thức</h5>
+            <h5 className="text-sm font-semibold text-[#f5ece0]">
+              2. Những khó khăn và thách thức
+            </h5>
             <div className="mt-3 grid grid-cols-1 gap-6 border-y border-[#f5ece0]/14 py-5 sm:grid-cols-2 lg:grid-cols-4">
               {CHALLENGES.map((item) => (
                 <div key={item.title}>
-                  <p className="text-sm font-semibold text-[#f5ece0]">{item.title}</p>
-                  <p className="mt-1.5 text-xs leading-relaxed text-[#f5ece0]/74">{item.detail}</p>
+                  <p className="text-sm font-semibold text-[#f5ece0]">
+                    {item.title}
+                  </p>
+                  <p className="mt-1.5 text-xs leading-relaxed text-[#f5ece0]/74">
+                    {item.detail}
+                  </p>
                 </div>
               ))}
             </div>
           </div>
 
           <div className="max-w-4xl">
-            <h5 className="text-sm font-semibold text-[#f5ece0]">3. Bài học kinh nghiệm</h5>
+            <h5 className="text-sm font-semibold text-[#f5ece0]">
+              3. Bài học kinh nghiệm
+            </h5>
             <p className="mt-2 text-sm text-[#f5ece0]/76">
               Thông qua dự án, nhóm rút ra một số bài học quan trọng:
             </p>
@@ -827,11 +897,15 @@ export function LessonFiveSection({
             </h4>
             <ul className="mt-3 divide-y divide-[#f5ece0]/12 border-y border-[#f5ece0]/12 text-sm leading-relaxed text-[#f5ece0]/78">
               {EVIDENCE_ITEMS.map((item) => (
-                <li key={item} className="py-2.5">{item}</li>
+                <li key={item} className="py-2.5">
+                  {item}
+                </li>
               ))}
             </ul>
             <div className="mt-5">
-              <p className="text-xs font-semibold text-[#f5ece0]/85">Tài liệu tham khảo</p>
+              <p className="text-xs font-semibold text-[#f5ece0]/85">
+                Tài liệu tham khảo
+              </p>
               <ul className="mt-2.5 flex flex-wrap gap-x-6 gap-y-2 text-xs">
                 {REFERENCES.map((ref) => (
                   <li key={ref.label}>
@@ -879,9 +953,15 @@ export function LessonFiveSection({
                     />
                   </div>
                   <figcaption className="mt-3 border-b border-[#f5ece0]/12 pb-3">
-                    <p className="font-[family-name:var(--font-mono)] text-[11px] text-[#f5ece0]/55 tabular-nums">{item.label}</p>
-                    <p className="mt-1 font-[family-name:var(--font-display)] text-sm font-semibold text-[#f5ece0]">{item.title}</p>
-                    <p className="mt-1 text-xs leading-relaxed text-[#f5ece0]/72">{item.caption}</p>
+                    <p className="font-[family-name:var(--font-mono)] text-[11px] text-[#f5ece0]/55 tabular-nums">
+                      {item.label}
+                    </p>
+                    <p className="mt-1 font-[family-name:var(--font-display)] text-sm font-semibold text-[#f5ece0]">
+                      {item.title}
+                    </p>
+                    <p className="mt-1 text-xs leading-relaxed text-[#f5ece0]/72">
+                      {item.caption}
+                    </p>
                   </figcaption>
                 </button>
               </figure>
