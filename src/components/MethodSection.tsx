@@ -1,7 +1,22 @@
 import { ExternalLink, X } from 'lucide-react';
 import { useEffect, useState } from 'react';
 
-interface InfographicItem {
+const BASE_URL = import.meta.env.BASE_URL;
+
+const INFOGRAPHICS: InfographicItem[] = [
+  {
+    id: 'infographic-bai-5',
+    index: '01',
+    title: 'Infographic Bài 5',
+    image: `${BASE_URL}assets/aistudio/image_64ae60e7.png`,
+  },
+  {
+    id: 'infographic-bai-6',
+    index: '02',
+    title: 'Infographic Bài 6',
+    image: `${BASE_URL}assets/aistudio/image_3a82545e.png`,
+  },
+];
   id: string;
   index: string;
   title: string;
