@@ -1,0 +1,106 @@
+﻿BÁO CÁO THỰC HÀNH KỸ THUẬT VIẾT PROMPT
+Ứng dụng Prompt Engineering trong học tập với ChatGPT
+Chủ đề minh họa xuyên suốt: Gallium Nitride (GaN) trong điện tử công suất
+I. MỤC TIÊU VÀ PHẠM VI THỰC HIỆN
+Báo cáo thực hành cách thiết kế prompt để khai thác hiệu quả mô hình ngôn ngữ lớn trong ba hoạt động học tập phổ biến: (1) tóm tắt tài liệu học thuật; (2) giải thích khái niệm phức tạp; và (3) tạo câu hỏi ôn tập. Mỗi hoạt động được xây dựng theo ba mức độ: cơ bản, cải tiến và nâng cao. Các prompt được minh họa trên cùng chủ đề Gallium Nitride (GaN) trong điện tử công suất nhằm giúp việc so sánh có cùng ngữ cảnh và tiêu chí.
+Công cụ sử dụng: ChatGPT. Tiêu chí so sánh gồm độ đúng trọng tâm, mức độ đầy đủ, cấu trúc và dễ hiểu, khả năng kiểm soát đầu ra, mức độ hữu ích cho học tập. Kết quả dưới đây là đánh giá định tính theo đầu ra mẫu và cấu trúc prompt; khi nộp bài, cần chạy từng prompt trong ChatGPT và chèn ảnh chụp màn hình thực tế vào các vị trí minh chứng.
+II. THIẾT KẾ PROMPT CHO BA TÁC VỤ HỌC TẬP
+1. Tác vụ 1 – Tóm tắt một tài liệu học thuật
+Tình huống: Người học có một bài báo/đoạn tài liệu về công nghệ GaN và cần nắm nhanh mục tiêu, phương pháp, kết quả và hạn chế.
+Prompt cơ bản: “Hãy tóm tắt tài liệu sau về GaN trong điện tử công suất: [dán tài liệu].”
+Nhận xét: Yêu cầu ngắn, dễ sử dụng nhưng chưa quy định độ dài, cấu trúc hoặc nội dung cần ưu tiên.
+Prompt cải tiến: “Bạn là trợ lý học thuật. Hãy tóm tắt tài liệu sau trong 200–250 từ bằng tiếng Việt. Chia thành 4 mục: (1) vấn đề nghiên cứu và mục tiêu; (2) phương pháp; (3) kết quả chính; (4) hạn chế và hướng nghiên cứu tiếp theo. Giữ nguyên các thuật ngữ kỹ thuật quan trọng, không tự thêm dữ kiện ngoài tài liệu. Nếu tài liệu không nêu thông tin nào, hãy ghi rõ ‘không đề cập’. Tài liệu: [dán tài liệu].”
+Nhận xét: Bổ sung vai trò, ngôn ngữ, độ dài, cấu trúc, nguyên tắc chống bịa và cách xử lý thông tin thiếu.
+Prompt nâng cao: “Đóng vai giảng viên hướng dẫn nghiên cứu trong lĩnh vực bán dẫn công suất. Hãy đọc tài liệu được cung cấp và tạo bản tóm tắt phục vụ sinh viên năm đầu. Trước khi viết, xác định câu hỏi nghiên cứu, loại nghiên cứu và các kết quả có bằng chứng trực tiếp trong văn bản. Trình bày kết quả cuối cùng theo bảng gồm: Thành phần – Nội dung – Bằng chứng/trích đoạn ngắn từ tài liệu. Sau bảng, viết đoạn tổng kết 120–150 từ và nêu 3 điều người học cần ghi nhớ. Ví dụ định dạng: ‘Mục tiêu | Đánh giá tổn hao đóng cắt của transistor GaN | Tác giả đo/so sánh…’. Không suy đoán khi thiếu dữ liệu; phân biệt rõ kết quả của tác giả với nhận xét của bạn. Tài liệu: [dán tài liệu].”
+Nhận xét: Kết hợp role prompting, hướng dẫn quy trình phân tích, few-shot về định dạng đầu ra và yêu cầu dẫn bằng chứng; không yêu cầu mô hình tiết lộ suy nghĩ nội bộ.
+2. Tác vụ 2 – Giải thích một khái niệm phức tạp
+Khái niệm được chọn: Vì sao GaN được gọi là vật liệu bán dẫn vùng cấm rộng và lợi thế này có ý nghĩa gì trong linh kiện công suất?
+Prompt cơ bản: “Giải thích vật liệu bán dẫn vùng cấm rộng và liên hệ với GaN.”
+Nhận xét: Có thể nhận được câu trả lời khái quát nhưng mức độ và cách diễn đạt chưa được kiểm soát.
+Prompt cải tiến: “Hãy giải thích khái niệm ‘vùng cấm rộng’ trong vật lý bán dẫn cho sinh viên mới học điện tử. Trình bày theo thứ tự: định nghĩa vùng cấm; so sánh định tính GaN với silicon; ảnh hưởng đến điện trường đánh thủng, nhiệt độ và tổn hao; ví dụ ứng dụng trong bộ nguồn. Dùng ngôn ngữ đơn giản, giải thích thuật ngữ ngay khi xuất hiện và kết thúc bằng 3 ý chính. Không đưa ra số liệu nếu không chắc chắn nguồn.”
+Nhận xét: Xác định đối tượng, trình tự, mức độ chi tiết và yêu cầu kết thúc giúp nội dung sư phạm hơn.
+Prompt nâng cao: “Bạn là giảng viên môn Linh kiện bán dẫn. Hãy dạy khái niệm ‘vùng cấm rộng’ theo phương pháp từ trực quan đến kỹ thuật cho sinh viên năm nhất. Cấu trúc: (1) ví dụ/ẩn dụ đời thường và nêu rõ giới hạn của phép so sánh; (2) định nghĩa chính xác; (3) so sánh GaN và Si trong bảng với các thuộc tính: độ rộng vùng cấm, điện trường đánh thủng tới hạn, khả năng làm việc ở tần số cao; (4) giải thích chuỗi nguyên nhân–kết quả từ đặc tính vật liệu đến lợi ích của bộ biến đổi; (5) một ví dụ ứng dụng; (6) 2 câu hỏi kiểm tra hiểu biết kèm đáp án. Ví dụ cách giải thích: ‘Vùng cấm là năng lượng cần thiết để electron chuyển từ vùng hóa trị lên vùng dẫn’. Phân biệt rõ xu hướng vật lý với thông số cụ thể; nếu nêu số liệu, ghi nguồn hoặc đánh dấu cần kiểm chứng.”
+Nhận xét: Áp dụng role prompting, scaffolding (từ dễ đến khó), ví dụ mẫu few-shot và kiểm soát độ chính xác của số liệu.
+3. Tác vụ 3 – Tạo bộ câu hỏi ôn tập
+Tình huống: Sau khi học về GaN HEMT và ứng dụng trong điện tử công suất, sinh viên cần câu hỏi để tự kiểm tra kiến thức.
+Prompt cơ bản: “Tạo câu hỏi ôn tập về GaN trong điện tử công suất.”
+Nhận xét: Chưa xác định số lượng, dạng câu hỏi, độ khó hoặc đáp án nên kết quả có thể thiếu cân đối.
+Prompt cải tiến: “Tạo 10 câu hỏi ôn tập về GaN trong điện tử công suất cho sinh viên đại học: 5 câu trắc nghiệm, 3 câu trả lời ngắn và 2 câu vận dụng. Bao phủ các nội dung: vùng cấm rộng, GaN HEMT, ưu điểm so với Si, tổn hao đóng cắt và thách thức khi thiết kế mạch. Sắp xếp từ dễ đến khó, cung cấp đáp án và giải thích ngắn sau phần câu hỏi.”
+Nhận xét: Quy định số lượng, loại câu, phạm vi kiến thức và độ khó giúp bộ câu hỏi cân đối hơn.
+Prompt nâng cao: “Bạn là giảng viên thiết kế đề kiểm tra môn Điện tử công suất. Hãy tạo bộ ôn tập 12 câu về GaN, dành cho sinh viên đã học kiến thức bán dẫn cơ bản. Phân bố: 4 câu nhận biết, 4 câu thông hiểu, 3 câu vận dụng và 1 câu phân tích tình huống; gồm 8 trắc nghiệm 4 lựa chọn và 4 câu tự luận ngắn. Mỗi câu phải kiểm tra một mục tiêu học tập cụ thể, tránh lặp ý và tránh phương án nhiễu vô lý. Sau câu hỏi, lập đáp án riêng kèm giải thích, mức độ khó và chủ đề kiến thức. Ví dụ câu vận dụng: ‘Vì sao tốc độ đóng cắt cao của GaN có thể giúp giảm kích thước một số phần tử thụ động trong bộ nguồn?’. Cuối cùng, kiểm tra lại để bảo đảm chỉ có một đáp án đúng cho mỗi câu trắc nghiệm.”
+Nhận xét: Kết hợp vai trò chuyên môn, phân tầng Bloom, ràng buộc cấu trúc, few-shot và bước tự rà soát chất lượng.
+III. BẢNG SO SÁNH PROMPT VÀ KẾT QUẢ
+Tác vụ
+	Mức prompt
+	Đầu ra dự kiến/quan sát
+	Ưu điểm
+	Hạn chế
+	Tóm tắt
+	Cơ bản
+	Tóm tắt tổng quát, độ dài và trọng tâm thay đổi theo tài liệu.
+	Nhanh, ít thao tác.
+	Có thể bỏ sót phương pháp/hạn chế; khó kiểm chứng.
+	Tóm tắt
+	Cải tiến
+	Tóm tắt theo 4 mục, có giới hạn từ và ghi rõ phần thiếu.
+	Có cấu trúc, dễ học.
+	Chưa bắt buộc chỉ ra bằng chứng cụ thể.
+	Tóm tắt
+	Nâng cao
+	Bảng bằng chứng, tổng kết và ý ghi nhớ.
+	Dễ đối chiếu với văn bản gốc, giảm suy diễn.
+	Prompt dài; cần cung cấp tài liệu đầy đủ.
+	Giải thích
+	Cơ bản
+	Định nghĩa và giải thích khái quát.
+	Dễ hỏi.
+	Có thể quá hàn lâm hoặc quá sơ lược.
+	Giải thích
+	Cải tiến
+	Giải thích theo trình tự, có so sánh và ví dụ.
+	Phù hợp người mới học.
+	Có thể vẫn thiếu kiểm tra mức độ hiểu.
+	Giải thích
+	Nâng cao
+	Bài giảng có ví dụ, bảng so sánh và câu hỏi kiểm tra.
+	Có tính sư phạm, nhiều lớp kiến thức.
+	Có nguy cơ đưa số liệu sai nếu không kiểm chứng.
+	Ôn tập
+	Cơ bản
+	Danh sách câu hỏi không đồng đều.
+	Tạo nhanh.
+	Thiếu đáp án, độ khó và phạm vi.
+	Ôn tập
+	Cải tiến
+	Bộ câu hỏi đa dạng, có đáp án.
+	Bao phủ chủ đề rõ hơn.
+	Chưa gắn từng câu với mục tiêu học tập.
+	Ôn tập
+	Nâng cao
+	Câu hỏi phân tầng, đáp án giải thích và tự rà soát.
+	Có thể dùng tự kiểm tra có hệ thống.
+	Cần giáo viên/người học rà soát đáp án chuyên môn.
+	Kết quả so sánh: Prompt nâng cao thường cho đầu ra ổn định và sát mục tiêu hơn vì nêu rõ vai trò, đối tượng, ngữ cảnh, cấu trúc, tiêu chí chất lượng và cách xử lý thông tin không chắc chắn. Prompt cải tiến đạt hiệu quả tốt với các nhiệm vụ thường ngày vì cân bằng giữa độ chi tiết và độ ngắn. Prompt cơ bản phù hợp khi cần gợi ý nhanh hoặc khi người dùng muốn khám phá chủ đề, nhưng không nên dùng cho nhiệm vụ đòi hỏi độ chính xác và cấu trúc cao.
+IV. PHÂN TÍCH VÌ SAO PROMPT HIỆU QUẢ HƠN
+·        Rõ mục tiêu: mô hình hiểu chính xác người dùng muốn tóm tắt, giảng giải hay kiểm tra kiến thức.
+·        Có ngữ cảnh và đối tượng: cùng một nội dung nhưng cách giải thích cho sinh viên năm nhất khác với chuyên gia.
+·        Có ràng buộc đầu ra: độ dài, số lượng, bảng biểu, tiêu đề và thứ tự trình bày giúp giảm câu trả lời lan man.
+·        Có tiêu chí chất lượng: yêu cầu nêu bằng chứng, không tự bịa, đánh dấu phần thiếu và kiểm tra đáp án giúp tăng khả năng kiểm soát.
+·        Kỹ thuật nâng cao được dùng đúng chỗ: role prompting định hướng vai trò; few-shot minh họa định dạng mong muốn; chia nhiệm vụ thành bước giúp mô hình xử lý có hệ thống. Nên yêu cầu tóm tắt các bước và căn cứ chính, không yêu cầu tiết lộ suy nghĩ nội bộ.
+·        Prompt quá dài hoặc chứa yêu cầu mâu thuẫn có thể làm giảm hiệu quả. Cần ưu tiên những chỉ dẫn thực sự liên quan đến mục tiêu.
+V. NGUYÊN TẮC VÀ MẸO VIẾT PROMPT HIỆU QUẢ
+1.          Bắt đầu bằng động từ hành động cụ thể: tóm tắt, so sánh, giải thích, phân loại, tạo câu hỏi.
+2.          Nêu rõ vai trò và người đọc khi điều đó ảnh hưởng đến độ sâu hoặc giọng văn.
+3.          Cung cấp tài liệu, dữ kiện và bối cảnh cần thiết; không yêu cầu AI đoán phần thông tin còn thiếu.
+4.          Chỉ định định dạng đầu ra: bảng, gạch đầu dòng, số câu, số từ, cấu trúc các mục.
+5.          Đưa ví dụ mẫu ngắn khi cần mô hình bắt chước một định dạng hoặc phong cách cụ thể.
+6.          Yêu cầu nêu giả định, giới hạn và nguồn cần kiểm chứng; kiểm tra lại dữ kiện quan trọng bằng tài liệu gốc.
+7.          Chia nhiệm vụ lớn thành các bước nhỏ; sau câu trả lời đầu tiên, tiếp tục yêu cầu chỉnh sửa hoặc đào sâu phần chưa đạt.
+8.          Không sao chép nguyên văn câu trả lời AI mà không kiểm tra. Người học chịu trách nhiệm về độ chính xác và tính trung thực học thuật.
+VI. KẾT LUẬN VÀ MINH CHỨNG THỰC HIỆN
+Qua ba tác vụ, có thể thấy chất lượng đầu ra phụ thuộc đáng kể vào chất lượng chỉ dẫn. Prompt cơ bản giúp bắt đầu nhanh; prompt cải tiến làm rõ yêu cầu; prompt nâng cao tăng khả năng kiểm soát và tính phù hợp với mục tiêu học tập. Tuy nhiên, prompt tốt không bảo đảm mọi thông tin đều chính xác. Người học cần đối chiếu nội dung chuyên môn với giáo trình, bài báo khoa học hoặc nguồn đáng tin cậy trước khi sử dụng.
+Vị trí chèn ảnh minh chứng thực tế (chụp màn hình khi chạy 9 prompt trên ChatGPT):
+·        Ảnh 1: Tác vụ tóm tắt – lần lượt chạy prompt cơ bản, cải tiến và nâng cao; chụp prompt và phần đầu kết quả.
+·        Ảnh 2: Tác vụ giải thích khái niệm – chụp prompt và câu trả lời, đặc biệt phần so sánh GaN với Si.
+·        Ảnh 3: Tác vụ tạo câu hỏi ôn tập – chụp bộ câu hỏi và đáp án do ChatGPT tạo.
+Ghi chú minh chứng: Các vị trí trên là chỗ để chèn ảnh chụp màn hình thật sau khi thực hiện. Không sử dụng ảnh minh họa giả làm bằng chứng thử nghiệm.

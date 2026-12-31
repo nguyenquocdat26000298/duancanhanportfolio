@@ -1,0 +1,6 @@
+{
+  "name": "Morrow",
+  "description": "Minimalist cinematic hero experience featuring liquid-glass optics, ambient motion backdrop, and curated film studies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

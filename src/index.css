@@ -1,0 +1,128 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", "Manrope", system-ui, sans-serif;
+  --font-sans: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --color-burgundy: #24060d;
+  --color-burgundy-deep: #1b040a;
+  --color-surface: #330b15;
+  --color-cream: #f5ece0;
+  --color-cream-muted: rgba(245, 236, 224, 0.78);
+  --color-hairline: rgba(245, 236, 224, 0.16);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #24060d;
+  color: #f5ece0;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  background-color: #24060d;
+  color: #f5ece0;
+  overflow-x: hidden;
+}
+
+/* Specular liquid-glass surface with masked directional gradient border */
+.liquid-glass {
+  background: rgba(245, 236, 224, 0.02);
+  background-blend-mode: luminosity;
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  border: none;
+  box-shadow: inset 0 1px 1px rgba(245, 236, 224, 0.14);
+  position: relative;
+  overflow: hidden;
+}
+
+.liquid-glass::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1.4px;
+  background: linear-gradient(
+    180deg,
+    rgba(245, 236, 224, 0.52) 0%,
+    rgba(245, 236, 224, 0.18) 20%,
+    rgba(245, 236, 224, 0) 40%,
+    rgba(245, 236, 224, 0) 60%,
+    rgba(245, 236, 224, 0.18) 80%,
+    rgba(245, 236, 224, 0.52) 100%
+  );
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+/* Hero entrance choreography */
+@keyframes fade-rise {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-rise {
+  animation: fade-rise 0.8s ease-out both;
+}
+
+.animate-fade-rise-delay {
+  animation: fade-rise 0.8s ease-out 0.2s both;
+}
+
+.animate-fade-rise-delay-2 {
+  animation: fade-rise 0.8s ease-out 0.4s both;
+}
+
+/* Slow compositor-only cinematic drift for default hero hardware plate */
+@keyframes cinema-drift {
+  0% {
+    transform: scale(1.03) translate3d(0%, 0%, 0);
+  }
+  50% {
+    transform: scale(1.08) translate3d(-1.2%, -0.6%, 0);
+  }
+  100% {
+    transform: scale(1.03) translate3d(0%, 0%, 0);
+  }
+}
+
+.animate-cinema-drift {
+  animation: cinema-drift 28s ease-in-out infinite;
+  will-change: transform;
+}
+
+.cinema-paused {
+  animation-play-state: paused;
+}
+
+/* Accessible focus outlines */
+:focus-visible {
+  outline: 1.5px solid rgba(245, 236, 224, 0.85);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-rise,
+  .animate-fade-rise-delay,
+  .animate-fade-rise-delay-2,
+  .animate-cinema-drift {
+    animation: none !important;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}

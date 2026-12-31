@@ -1,0 +1,52 @@
+﻿STT
+	Tài liệu & nguồn gốc (Harvard style)
+	Phân tích tiêu chí & độ tin cậy
+	Xếp hạng
+	1
+	Mishra, U.K., Shen, L., Kazior, T.E. and Wu, Y. (2008), “GaN-Based RF Power Devices and Amplifiers”, Proceedings of the IEEE, 96(2), pp. 287–305. DOI: 10.1109/JPROC.2007.911060.
+	Tác giả là chuyên gia GaN; IEEE uy tín. Bài tổng quan về HEMT, vật liệu, cấu trúc linh kiện và khuếch đại RF. Có DOI, được trích dẫn rộng; phạm vi nghiêng về RF hơn điện tử công suất chuyển đổi.
+	Cao
+	2
+	Baliga, B.J. (2013), “Gallium nitride devices for power electronic applications”, Semiconductor Science and Technology, 28(7), 074011. DOI: 10.1088/0268-1242/28/7/074011.
+	Tác giả có chuyên môn sâu về bán dẫn công suất; IOP Publishing uy tín. Tổng quan đặc tính GaN, HFET và thiết bị công suất đứng. Có DOI, nội dung chuyên môn rõ; cần bổ sung nghiên cứu mới hơn do năm xuất bản 2013.
+	Cao
+	3
+	Chen, K.J. et al. (2017), “GaN-on-Si Power Technology: Devices and Applications”, IEEE Transactions on Electron Devices, 64(3), pp. 779–795. DOI: 10.1109/TED.2017.2657579.
+	Nhóm tác giả thuộc nghiên cứu và công nghiệp bán dẫn; IEEE uy tín. Tổng quan cấu trúc GaN-on-Si, giải pháp normally-off và ứng dụng mạch. Có DOI và thông tin xuất bản đầy đủ; nguồn nền tảng có giá trị cao.
+	Rất cao
+	4
+	Hu, J. et al. (2018), “Materials and processing issues in vertical GaN power electronics”, Materials Science in Semiconductor Processing, 78, pp. 75–84. DOI: 10.1016/j.mssp.2017.09.033.
+	Nhóm nghiên cứu có liên hệ MIT; Elsevier uy tín. Tổng quan vật liệu, quy trình chế tạo và linh kiện GaN công suất đứng. Có DOI và nội dung học thuật; phạm vi tập trung vào cấu trúc đứng.
+	Cao
+	5
+	Dalla Vecchia, M., Ravyts, S., Van den Broeck, G. and Driesen, J. (2019), “Gallium-Nitride Semiconductor Technology and Its Practical Design Challenges in Power Electronics Applications: An Overview”, Energies, 12(14), 2663. DOI: 10.3390/en12142663.
+	Tác giả thuộc lĩnh vực kỹ thuật điện; tạp chí Energies có thông tin xuất bản và DOI. Tổng quan các thách thức thiết kế bộ biến đổi, linh kiện thụ động, quản lý nhiệt và thử nghiệm. Tính phù hợp chủ đề cao.
+	Cao
+	6
+	De Santi, C. et al. (2021), “Review on the degradation of GaN-based lateral power transistors”, e-Prime, 1, 100018. DOI: 10.1016/j.prime.2021.100018.
+	Nhóm tác giả nghiên cứu linh kiện GaN; Elsevier phát hành. Bài tổng quan cơ chế suy giảm, đánh thủng, rò điện và độ tin cậy transistor. Có DOI, nội dung chuyên sâu và cập nhật.
+	Cao
+	7
+	Zhong, Y. et al. (2022), “A review on the GaN-on-Si power electronic devices”, Fundamental Research, 2(3), pp. 462–475. DOI: 10.1016/j.fmre.2021.11.028.
+	Nhóm tác giả từ các cơ sở nghiên cứu/đại học; bài được lập chỉ mục PubMed/PMC. Tổng quan epitaxy, cấu trúc normally-off, chế tạo và độ tin cậy. Có DOI và tài liệu tham khảo; tương đối cập nhật.
+	Rất cao
+	8
+	Musumeci, S. and Barba, V. (2023), “Gallium Nitride Power Devices in Power Electronics Applications: State of Art and Perspectives”, Energies, 16(9), 3894. DOI: 10.3390/en16093894.
+	Tác giả thuộc Politecnico di Torino; bài có lịch sử xuất bản công khai. So sánh ưu/nhược điểm GaN HEMT với Si và SiC, phân tích ứng dụng điện áp thấp/cao. Có DOI, năm xuất bản mới.
+	Rất cao
+	9
+	Kozak, J.P. et al. (2023), “Stability, Reliability, and Robustness of GaN Power Devices: A Review”, IEEE Transactions on Power Electronics, 38(7), pp. 8442–8471. DOI: 10.1109/TPEL.2023.3266365.
+	Nhóm tác giả chuyên sâu về độ tin cậy thiết bị; IEEE uy tín. Tổng quan ổn định khi đóng cắt, quá áp, ngắn mạch, tuổi thọ và điều kiện nhiệt độ/bức xạ. Có DOI, tính cập nhật và phù hợp rất cao.
+	Rất cao
+	10
+	Wellmann, P., Ohtani, N. and Rupp, R. (eds.) (2021), Wide Bandgap Semiconductors for Power Electronics: Materials, Devices, Applications. Weinheim: Wiley-VCH. DOI: 10.1002/9783527824724.
+	Sách chuyên khảo của Wiley-VCH, biên tập bởi chuyên gia vật liệu bán dẫn. Bao quát GaN, SiC và ứng dụng linh kiện công suất. Có tính hệ thống, phù hợp kiến thức nền; cần kết hợp bài báo mới cho kết quả cập nhật.
+	Rất cao
+	11
+	Deboy, G., Kasper, M. and Sanchez, J. (2022), Gallium nitride technology in server and telecom applications. Infineon Technologies, White Paper.
+	Tác giả là kỹ sư/chuyên gia của Infineon; tài liệu có đơn vị phát hành và tác giả rõ. Trình bày e-mode GaN HEMT trong nguồn máy chủ/viễn thông. Có giá trị ứng dụng nhưng có thể mang góc nhìn nhà sản xuất.
+	Khá
+	12
+	Infineon Technologies (n.d.), “What is Gallium Nitride (GaN) and what is it good for?”. Available at: https://www.infineon.com/product-information/what-is-gan (Accessed: 30 December 2026).
+	Nguồn từ nhà sản xuất bán dẫn lớn, giải thích khái niệm, đặc tính và ứng dụng. Dễ tiếp cận nhưng không trình bày phương pháp nghiên cứu hay phản biện học thuật; chỉ nên dùng bổ trợ.
+	Khá
