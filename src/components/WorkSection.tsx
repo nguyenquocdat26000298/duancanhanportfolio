@@ -1,7 +1,9 @@
 import { X } from 'lucide-react';
 import { useEffect, useState } from 'react';
 
-const PROFILE_IMAGE = '/assets/aistudio/image_f2626944.png';
+const BASE_URL = import.meta.env.BASE_URL;
+
+const PROFILE_IMAGE = `${BASE_URL}assets/aistudio/image_f2626944.png`;
 
 const PROFILE_DETAILS = [
   { label: 'Họ và tên', value: 'Nguyễn Quốc Đạt' },
@@ -31,12 +33,12 @@ const GALLERY_PHOTOS: GalleryPhoto[] = [
   {
     id: 'bong-chuyen',
     title: 'Bóng Chuyền',
-    image: '/assets/aistudio/image_83c77467.png',
+    image: `${BASE_URL}assets/aistudio/image_83c77467.png`,
   },
   {
     id: 'ca-hat',
     title: 'Ca Hát',
-    image: '/assets/aistudio/image_df60e8a9.png',
+    image: `${BASE_URL}assets/aistudio/image_df60e8a9.png`,
   },
 ];
 
