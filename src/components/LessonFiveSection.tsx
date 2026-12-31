@@ -323,7 +323,6 @@ export function LessonFiveSection({
 
   return (
     <article id="bai-5" className="scroll-mt-24 py-12">
-      {/* Header & Preserved Link */}
       <div className="max-w-4xl">
         <p className="font-[family-name:var(--font-mono)] text-xs text-[#f5ece0]/52 tabular-nums">
           05.
@@ -363,21 +362,18 @@ export function LessonFiveSection({
               Nhập môn công nghệ số
             </dd>
           </div>
-
           <div>
             <dt className="text-xs text-[#f5ece0]/58">Nhóm</dt>
             <dd className="mt-1 font-[family-name:var(--font-mono)] text-xs font-medium text-[#f5ece0] tabular-nums md:text-sm">
               1231231
             </dd>
           </div>
-
           <div>
             <dt className="text-xs text-[#f5ece0]/58">Thành viên thực hiện</dt>
             <dd className="mt-1 font-medium text-[#f5ece0]">
               1. Nguyễn Quốc Đạt
             </dd>
           </div>
-
           <div>
             <dt className="text-xs text-[#f5ece0]/58">Chủ đề</dt>
             <dd className="mt-1 font-medium text-[#f5ece0]">
@@ -388,7 +384,6 @@ export function LessonFiveSection({
       </div>
 
       <div className="mt-10 space-y-12">
-        {/* II. Giới thiệu dự án */}
         <section className="max-w-4xl space-y-6">
           <h4 className="font-[family-name:var(--font-display)] text-lg font-semibold text-[#f5ece0] md:text-xl">
             II. Giới thiệu dự án
@@ -398,7 +393,6 @@ export function LessonFiveSection({
             <h5 className="text-sm font-semibold text-[#f5ece0]">
               1. Lý do lựa chọn chủ đề
             </h5>
-
             <div className="mt-2 space-y-2.5 text-sm leading-relaxed text-[#f5ece0]/80">
               <p>
                 Trong thời đại công nghệ số, trí tuệ nhân tạo (AI) đang ngày càng
@@ -407,13 +401,11 @@ export function LessonFiveSection({
                 Copilot hỗ trợ sinh viên tìm kiếm thông tin, giải thích kiến
                 thức, tóm tắt tài liệu và xây dựng kế hoạch học tập.
               </p>
-
               <p>
                 Tuy nhiên, việc sử dụng AI cũng đặt ra một số vấn đề như phụ
                 thuộc quá mức vào công nghệ, tiếp nhận thông tin sai lệch và
                 thiếu kỹ năng kiểm chứng nguồn thông tin.
               </p>
-
               <p>
                 Vì vậy, nhóm lựa chọn chủ đề &ldquo;Ứng dụng AI trong học tập
                 đại học&rdquo; nhằm giúp sinh viên hiểu rõ lợi ích, hạn chế và
@@ -427,14 +419,10 @@ export function LessonFiveSection({
               <h5 className="text-sm font-semibold text-[#f5ece0]">
                 2. Mục tiêu dự án
               </h5>
-
               <ul className="mt-2.5 space-y-2 text-sm leading-relaxed text-[#f5ece0]/80">
                 {PROJECT_GOALS.map((goal) => (
                   <li key={goal} className="flex items-start gap-2.5">
-                    <span
-                      className="mt-2 h-1 w-1 shrink-0 rounded-full bg-[#f5ece0]/50"
-                      aria-hidden="true"
-                    />
+                    <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-[#f5ece0]/50" />
                     <span>{goal}</span>
                   </li>
                 ))}
@@ -445,14 +433,12 @@ export function LessonFiveSection({
               <h5 className="text-sm font-semibold text-[#f5ece0]">
                 3. Đối tượng mục tiêu
               </h5>
-
               <div className="mt-2.5 space-y-2.5 text-sm leading-relaxed text-[#f5ece0]/80">
                 <p>
                   Đối tượng hướng đến là sinh viên đại học, đặc biệt là những
                   người thường xuyên sử dụng Internet và các công cụ công nghệ
                   trong quá trình học tập.
                 </p>
-
                 <p>
                   Nội dung được thiết kế với ngôn ngữ dễ hiểu, hình ảnh trực quan
                   và thông tin ngắn gọn để phù hợp với thói quen tiếp nhận nội
@@ -463,7 +449,6 @@ export function LessonFiveSection({
           </div>
         </section>
 
-        {/* III. Lập kế hoạch sáng tạo nội dung */}
         <section className="space-y-8 border-t border-[#f5ece0]/14 pt-10">
           <div className="max-w-4xl">
             <h4 className="font-[family-name:var(--font-display)] text-lg font-semibold text-[#f5ece0] md:text-xl">
@@ -474,26 +459,20 @@ export function LessonFiveSection({
               <h5 className="text-sm font-semibold text-[#f5ece0]">
                 1. Nghiên cứu và thu thập thông tin
               </h5>
-
               <p className="mt-2 text-sm leading-relaxed text-[#f5ece0]/80">
                 Nhóm tiến hành tìm hiểu về các ứng dụng AI trong giáo dục thông
                 qua tài liệu học tập, các trang thông tin công nghệ và tài liệu
                 hướng dẫn sử dụng những công cụ AI phổ biến. Các nội dung chính
                 được nghiên cứu gồm:
               </p>
-
               <ul className="mt-3 space-y-1.5 text-sm leading-relaxed text-[#f5ece0]/78">
                 {RESEARCH_TOPICS.map((item) => (
                   <li key={item} className="flex items-start gap-2.5">
-                    <span
-                      className="mt-2 h-1 w-1 shrink-0 rounded-full bg-[#f5ece0]/50"
-                      aria-hidden="true"
-                    />
+                    <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-[#f5ece0]/50" />
                     <span>{item}</span>
                   </li>
                 ))}
               </ul>
-
               <p className="mt-4 border-l-2 border-[#f5ece0]/35 pl-4 text-sm leading-relaxed text-[#f5ece0]/88">
                 Thông điệp chính của dự án: AI là công cụ hỗ trợ học tập hiệu
                 quả nhưng không thể thay thế tư duy và khả năng sáng tạo của con
@@ -506,37 +485,25 @@ export function LessonFiveSection({
             <h5 className="text-sm font-semibold text-[#f5ece0]">
               2. Ý tưởng các loại nội dung
             </h5>
-
             <p className="mt-1.5 text-sm text-[#f5ece0]/75">
               Nhóm xây dựng ba loại nội dung khác nhau nhưng cùng hướng đến một
               thông điệp thống nhất.
             </p>
-
             <div className="mt-3 w-full overflow-x-auto border-y border-[#f5ece0]/16">
               <table className="w-full min-w-[600px] border-collapse text-left text-sm">
                 <thead>
                   <tr className="border-b border-[#f5ece0]/20 text-xs font-medium text-[#f5ece0]/65">
                     <th className="w-36 py-3 pr-3">Loại nội dung</th>
-                    <th className="w-[45%] py-3 px-3">Ý tưởng triển khai</th>
+                    <th className="w-[45%] px-3 py-3">Ý tưởng triển khai</th>
                     <th className="py-3 pl-3">Mục đích</th>
                   </tr>
                 </thead>
-
                 <tbody className="divide-y divide-[#f5ece0]/12">
                   {CONTENT_IDEAS.map((row) => (
-                    <tr
-                      key={row.type}
-                      className="transition-colors hover:bg-[#f5ece0]/[0.035]"
-                    >
-                      <td className="py-3 pr-3 font-medium text-[#f5ece0]">
-                        {row.type}
-                      </td>
-                      <td className="py-3 px-3 text-[#f5ece0]/80">
-                        {row.idea}
-                      </td>
-                      <td className="py-3 pl-3 text-[#f5ece0]/75">
-                        {row.purpose}
-                      </td>
+                    <tr key={row.type} className="transition-colors hover:bg-[#f5ece0]/[0.035]">
+                      <td className="py-3 pr-3 font-medium text-[#f5ece0]">{row.type}</td>
+                      <td className="px-3 py-3 text-[#f5ece0]/80">{row.idea}</td>
+                      <td className="py-3 pl-3 text-[#f5ece0]/75">{row.purpose}</td>
                     </tr>
                   ))}
                 </tbody>
@@ -545,20 +512,12 @@ export function LessonFiveSection({
           </div>
 
           <div>
-            <h5 className="text-sm font-semibold text-[#f5ece0]">
-              3. Công cụ sử dụng
-            </h5>
-
+            <h5 className="text-sm font-semibold text-[#f5ece0]">3. Công cụ sử dụng</h5>
             <div className="mt-3 grid grid-cols-1 gap-6 border-y border-[#f5ece0]/14 py-5 md:grid-cols-3">
               {TOOLS_USED.map((tool) => (
                 <div key={tool.name}>
-                  <p className="font-[family-name:var(--font-mono)] text-xs font-medium text-[#f5ece0]">
-                    {tool.name}
-                  </p>
-
-                  <p className="mt-1.5 text-sm leading-relaxed text-[#f5ece0]/76">
-                    {tool.description}
-                  </p>
+                  <p className="font-[family-name:var(--font-mono)] text-xs font-medium text-[#f5ece0]">{tool.name}</p>
+                  <p className="mt-1.5 text-sm leading-relaxed text-[#f5ece0]/76">{tool.description}</p>
                 </div>
               ))}
             </div>
@@ -568,32 +527,21 @@ export function LessonFiveSection({
             <h5 className="text-sm font-semibold text-[#f5ece0]">
               4. Lịch trình sáng tạo và xuất bản
             </h5>
-
             <div className="mt-3 w-full overflow-x-auto border-y border-[#f5ece0]/16">
               <table className="w-full min-w-[600px] border-collapse text-left text-sm">
                 <thead>
                   <tr className="border-b border-[#f5ece0]/20 text-xs font-medium text-[#f5ece0]/65">
                     <th className="w-28 py-3 pr-3">Thời gian</th>
-                    <th className="w-[48%] py-3 px-3">Công việc</th>
+                    <th className="w-[48%] px-3 py-3">Công việc</th>
                     <th className="py-3 pl-3">Kết quả dự kiến</th>
                   </tr>
                 </thead>
-
                 <tbody className="divide-y divide-[#f5ece0]/12">
                   {SCHEDULE.map((row) => (
-                    <tr
-                      key={row.day}
-                      className="transition-colors hover:bg-[#f5ece0]/[0.035]"
-                    >
-                      <td className="py-3 pr-3 font-[family-name:var(--font-mono)] text-xs text-[#f5ece0]/88 whitespace-nowrap">
-                        {row.day}
-                      </td>
-                      <td className="py-3 px-3 text-[#f5ece0]/82">
-                        {row.task}
-                      </td>
-                      <td className="py-3 pl-3 text-[#f5ece0]/74">
-                        {row.output}
-                      </td>
+                    <tr key={row.day} className="transition-colors hover:bg-[#f5ece0]/[0.035]">
+                      <td className="whitespace-nowrap py-3 pr-3 font-[family-name:var(--font-mono)] text-xs text-[#f5ece0]/88">{row.day}</td>
+                      <td className="px-3 py-3 text-[#f5ece0]/82">{row.task}</td>
+                      <td className="py-3 pl-3 text-[#f5ece0]/74">{row.output}</td>
                     </tr>
                   ))}
                 </tbody>
@@ -602,23 +550,19 @@ export function LessonFiveSection({
           </div>
         </section>
 
-        {/* IV. Quá trình sáng tạo các sản phẩm nội dung số */}
         <section className="space-y-10 border-t border-[#f5ece0]/14 pt-10">
           <h4 className="font-[family-name:var(--font-display)] text-lg font-semibold text-[#f5ece0] md:text-xl">
             IV. Quá trình sáng tạo các sản phẩm nội dung số
           </h4>
 
-          {/* IV.1 Bài viết */}
           <div className="max-w-4xl">
             <h5 className="font-[family-name:var(--font-display)] text-base font-semibold text-[#f5ece0] md:text-lg">
               1. Sản phẩm thứ nhất: Bài viết
             </h5>
-
             <p className="mt-2 text-sm font-semibold text-[#f5ece0]/92">
               Tiêu đề: Ứng dụng AI trong học tập đại học – Học tập thông minh
               hơn trong thời đại số
             </p>
-
             <div className="mt-4 space-y-3 text-sm leading-relaxed text-[#f5ece0]/80">
               <p>
                 Trí tuệ nhân tạo đang tạo ra những thay đổi đáng kể trong phương
@@ -627,53 +571,39 @@ export function LessonFiveSection({
                 thể tận dụng những công cụ AI để hỗ trợ quá trình tiếp thu kiến
                 thức.
               </p>
-
               <p>
-                <span className="font-semibold text-[#f5ece0]">
-                  Thứ nhất, AI hỗ trợ tìm kiếm và tổng hợp thông tin.
-                </span>{' '}
+                <span className="font-semibold text-[#f5ece0]">Thứ nhất, AI hỗ trợ tìm kiếm và tổng hợp thông tin.</span>{' '}
                 Các công cụ AI có thể giúp sinh viên tóm tắt tài liệu dài, hệ
                 thống hóa kiến thức và tìm ra những nội dung quan trọng. Điều
                 này giúp tiết kiệm thời gian trong quá trình chuẩn bị bài học và
                 ôn tập.
               </p>
-
               <p>
-                <span className="font-semibold text-[#f5ece0]">
-                  Thứ hai, AI giúp giải thích những kiến thức phức tạp.
-                </span>{' '}
+                <span className="font-semibold text-[#f5ece0]">Thứ hai, AI giúp giải thích những kiến thức phức tạp.</span>{' '}
                 Khi gặp một khái niệm khó hiểu, sinh viên có thể yêu cầu AI giải
                 thích bằng ngôn ngữ đơn giản hơn, đưa ra ví dụ minh họa hoặc
                 hướng dẫn giải quyết vấn đề theo từng bước. Đây là phương pháp
                 hữu ích để hỗ trợ việc tự học.
               </p>
-
               <p>
-                <span className="font-semibold text-[#f5ece0]">
-                  Thứ ba, AI hỗ trợ luyện tập và kiểm tra kiến thức.
-                </span>{' '}
+                <span className="font-semibold text-[#f5ece0]">Thứ ba, AI hỗ trợ luyện tập và kiểm tra kiến thức.</span>{' '}
                 Sinh viên có thể yêu cầu AI tạo câu hỏi trắc nghiệm, bài tập
                 thực hành hoặc đề ôn tập dựa trên nội dung đã học. Qua đó, người
                 học có thể tự đánh giá mức độ hiểu bài và nhận biết những kiến
                 thức còn thiếu.
               </p>
-
               <p>
-                <span className="font-semibold text-[#f5ece0]">
-                  Thứ tư, AI hỗ trợ phát triển ý tưởng và nghiên cứu.
-                </span>{' '}
+                <span className="font-semibold text-[#f5ece0]">Thứ tư, AI hỗ trợ phát triển ý tưởng và nghiên cứu.</span>{' '}
                 AI có thể gợi ý chủ đề nghiên cứu, xây dựng dàn ý và đề xuất
                 hướng tiếp cận một vấn đề. Tuy nhiên, sinh viên cần tự đánh giá,
                 kiểm chứng và chịu trách nhiệm đối với nội dung sử dụng.
               </p>
-
               <p>
                 Bên cạnh những lợi ích trên, AI cũng tồn tại một số hạn chế.
                 Công cụ này đôi khi đưa ra thông tin không chính xác hoặc nguồn
                 tham khảo không đáng tin cậy. Nếu quá phụ thuộc vào AI, sinh
                 viên có thể mất đi khả năng tư duy độc lập và giải quyết vấn đề.
               </p>
-
               <p className="border-t border-[#f5ece0]/12 pt-3 text-[#f5ece0]/86">
                 <span className="font-semibold text-[#f5ece0]">Kết luận:</span>{' '}
                 AI là một trợ lý học tập hữu ích nếu được sử dụng đúng cách.
@@ -684,48 +614,37 @@ export function LessonFiveSection({
             </div>
           </div>
 
-          {/* IV.2 Infographic with Picture */}
           <div className="grid grid-cols-1 gap-8 border-t border-[#f5ece0]/14 pt-8 lg:grid-cols-12 lg:items-start">
             <div className="lg:col-span-7">
               <h5 className="font-[family-name:var(--font-display)] text-base font-semibold text-[#f5ece0] md:text-lg">
                 2. Sản phẩm thứ hai: Infographic
               </h5>
-
               <p className="mt-3 text-sm font-medium text-[#f5ece0]/92">
                 &ldquo;ỨNG DỤNG AI TRONG HỌC TẬP ĐẠI HỌC – HỌC THÔNG MINH HƠN,
                 VƯƠN XA HƠN CÙNG AI!&rdquo;
               </p>
-
               <p className="mt-2.5 text-sm leading-relaxed text-[#f5ece0]/80">
                 Infographic được thiết kế bằng Canva với tông màu xanh dương và
                 vàng, kết hợp các biểu tượng công nghệ và hình ảnh sinh viên sử
                 dụng máy tính. Nội dung tập trung vào bốn ứng dụng chính:
               </p>
-
               <ol className="mt-5 divide-y divide-[#f5ece0]/12 border-y border-[#f5ece0]/12">
                 {INFOGRAPHIC_POINTS.map((point) => (
                   <li key={point.index} className="flex items-start gap-3 py-3">
-                    <span className="font-[family-name:var(--font-mono)] text-xs text-[#f5ece0]/55 tabular-nums">
-                      {point.index}.
-                    </span>
-
+                    <span className="font-[family-name:var(--font-mono)] text-xs text-[#f5ece0]/55 tabular-nums">{point.index}.</span>
                     <p className="text-sm leading-relaxed text-[#f5ece0]/82">
-                      <span className="font-semibold text-[#f5ece0]">
-                        {point.title}:
-                      </span>{' '}
+                      <span className="font-semibold text-[#f5ece0]">{point.title}:</span>{' '}
                       {point.detail}
                     </p>
                   </li>
                 ))}
               </ol>
-
               <p className="mt-4 text-sm text-[#f5ece0]/84">
                 Thông điệp cảnh báo được nhấn mạnh ở cuối infographic:{' '}
                 <span className="font-semibold text-[#f5ece0]">
                   AI là trợ lý, không thay thế tư duy.
                 </span>
               </p>
-
               <button
                 type="button"
                 onClick={scrollToInfographic}
@@ -750,71 +669,47 @@ export function LessonFiveSection({
                     className="h-auto w-full object-contain transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.015]"
                   />
                 </div>
-
                 <figcaption className="mt-2.5 flex items-center justify-between text-xs text-[#f5ece0]/62">
                   <span>Infographic Bài 5</span>
-                  <span className="font-[family-name:var(--font-mono)] text-[11px]">
-                    Nhấn để phóng to
-                  </span>
+                  <span className="font-[family-name:var(--font-mono)] text-[11px]">Nhấn để phóng to</span>
                 </figcaption>
               </button>
             </figure>
           </div>
 
-          {/* IV.3 Video ngắn */}
           <div className="border-t border-[#f5ece0]/14 pt-8">
             <h5 className="font-[family-name:var(--font-display)] text-base font-semibold text-[#f5ece0] md:text-lg">
               3. Sản phẩm thứ ba: Video ngắn
             </h5>
-
             <p className="mt-2 text-sm text-[#f5ece0]/80">
-              <span className="font-semibold text-[#f5ece0]">
-                Chủ đề video:
-              </span>{' '}
+              <span className="font-semibold text-[#f5ece0]">Chủ đề video:</span>{' '}
               4 cách sử dụng AI để học tập hiệu quả hơn.{' '}
               <span className="ml-2 font-[family-name:var(--font-mono)] text-xs text-[#f5ece0]/62 tabular-nums">
                 Thời lượng dự kiến: 60–90 giây
               </span>
             </p>
-
             <div className="mt-4 w-full overflow-x-auto border-y border-[#f5ece0]/16">
               <table className="w-full min-w-[680px] border-collapse text-left text-sm">
                 <thead>
                   <tr className="border-b border-[#f5ece0]/20 text-xs font-medium text-[#f5ece0]/65">
                     <th className="w-44 py-3 pr-3">Cảnh</th>
-                    <th className="w-28 py-3 px-3">Thời lượng</th>
-                    <th className="w-[30%] py-3 px-3">Hình ảnh minh họa</th>
+                    <th className="w-28 px-3 py-3">Thời lượng</th>
+                    <th className="w-[30%] px-3 py-3">Hình ảnh minh họa</th>
                     <th className="py-3 pl-3">Lời dẫn</th>
                   </tr>
                 </thead>
-
                 <tbody className="divide-y divide-[#f5ece0]/12">
                   {VIDEO_SCENES.map((row) => (
-                    <tr
-                      key={row.scene}
-                      className="align-top transition-colors hover:bg-[#f5ece0]/[0.035]"
-                    >
-                      <td className="py-3.5 pr-3 font-medium text-[#f5ece0]">
-                        {row.scene}
-                      </td>
-
-                      <td className="py-3.5 px-3 font-[family-name:var(--font-mono)] text-xs text-[#f5ece0]/70 whitespace-nowrap tabular-nums">
-                        {row.duration}
-                      </td>
-
-                      <td className="py-3.5 px-3 text-[#f5ece0]/78">
-                        {row.visual}
-                      </td>
-
-                      <td className="py-3.5 pl-3 text-[#f5ece0]/82">
-                        {row.voiceover}
-                      </td>
+                    <tr key={row.scene} className="align-top transition-colors hover:bg-[#f5ece0]/[0.035]">
+                      <td className="py-3.5 pr-3 font-medium text-[#f5ece0]">{row.scene}</td>
+                      <td className="whitespace-nowrap px-3 py-3.5 font-[family-name:var(--font-mono)] text-xs text-[#f5ece0]/70 tabular-nums">{row.duration}</td>
+                      <td className="px-3 py-3.5 text-[#f5ece0]/78">{row.visual}</td>
+                      <td className="py-3.5 pl-3 text-[#f5ece0]/82">{row.voiceover}</td>
                     </tr>
                   ))}
                 </tbody>
               </table>
             </div>
-
             <p className="mt-3 text-sm text-[#f5ece0]/76">
               Video được biên tập bằng CapCut, kết hợp hình ảnh minh họa, phụ
               đề, âm thanh nền và hiệu ứng chuyển cảnh.
@@ -822,32 +717,23 @@ export function LessonFiveSection({
           </div>
         </section>
 
-        {/* V. Quản lý công việc và theo dõi tiến độ */}
         <section className="space-y-4 border-t border-[#f5ece0]/14 pt-10">
           <h4 className="font-[family-name:var(--font-display)] text-lg font-semibold text-[#f5ece0] md:text-xl">
             V. Quản lý công việc và theo dõi tiến độ
           </h4>
-
           <p className="max-w-4xl text-sm leading-relaxed text-[#f5ece0]/80">
             Nhóm lựa chọn Trello làm công cụ quản lý dự án vì giao diện trực
             quan và khả năng theo dõi công việc theo phương pháp Kanban. Bảng
             Trello được chia thành ba cột chính:
           </p>
-
           <div className="grid grid-cols-1 gap-6 border-y border-[#f5ece0]/14 py-5 md:grid-cols-3">
             {TRELLO_COLUMNS.map((col) => (
               <div key={col.name}>
-                <p className="font-[family-name:var(--font-mono)] text-xs font-medium text-[#f5ece0]">
-                  {col.name}
-                </p>
-
-                <p className="mt-1.5 text-sm leading-relaxed text-[#f5ece0]/76">
-                  {col.detail}
-                </p>
+                <p className="font-[family-name:var(--font-mono)] text-xs font-medium text-[#f5ece0]">{col.name}</p>
+                <p className="mt-1.5 text-sm leading-relaxed text-[#f5ece0]/76">{col.detail}</p>
               </div>
             ))}
           </div>
-
           <p className="max-w-4xl text-sm leading-relaxed text-[#f5ece0]/78">
             Mỗi công việc được tạo thành một thẻ riêng, có mô tả nhiệm vụ, người
             phụ trách và thời hạn hoàn thành. Việc sử dụng Trello giúp nhóm dễ
@@ -856,17 +742,12 @@ export function LessonFiveSection({
           </p>
         </section>
 
-        {/* VI. Đánh giá quá trình thực hiện */}
         <section className="space-y-8 border-t border-[#f5ece0]/14 pt-10">
           <h4 className="font-[family-name:var(--font-display)] text-lg font-semibold text-[#f5ece0] md:text-xl">
             VI. Đánh giá quá trình thực hiện
           </h4>
-
           <div className="max-w-4xl">
-            <h5 className="text-sm font-semibold text-[#f5ece0]">
-              1. Những thuận lợi
-            </h5>
-
+            <h5 className="text-sm font-semibold text-[#f5ece0]">1. Những thuận lợi</h5>
             <div className="mt-2 space-y-2.5 text-sm leading-relaxed text-[#f5ece0]/80">
               <p>
                 Trong quá trình thực hiện, nhóm nhận thấy các công cụ sáng tạo
@@ -876,7 +757,6 @@ export function LessonFiveSection({
                 phụ đề và hiệu ứng thuận tiện. Trello giúp quản lý công việc rõ
                 ràng và theo dõi tiến độ của từng nhiệm vụ.
               </p>
-
               <p>
                 Bên cạnh đó, chủ đề AI trong học tập gần gũi với sinh viên nên
                 việc tìm kiếm ý tưởng và xây dựng nội dung tương đối thuận lợi.
@@ -885,41 +765,26 @@ export function LessonFiveSection({
           </div>
 
           <div>
-            <h5 className="text-sm font-semibold text-[#f5ece0]">
-              2. Những khó khăn và thách thức
-            </h5>
-
+            <h5 className="text-sm font-semibold text-[#f5ece0]">2. Những khó khăn và thách thức</h5>
             <div className="mt-3 grid grid-cols-1 gap-6 border-y border-[#f5ece0]/14 py-5 sm:grid-cols-2 lg:grid-cols-4">
               {CHALLENGES.map((item) => (
                 <div key={item.title}>
-                  <p className="text-sm font-semibold text-[#f5ece0]">
-                    {item.title}
-                  </p>
-
-                  <p className="mt-1.5 text-xs leading-relaxed text-[#f5ece0]/74">
-                    {item.detail}
-                  </p>
+                  <p className="text-sm font-semibold text-[#f5ece0]">{item.title}</p>
+                  <p className="mt-1.5 text-xs leading-relaxed text-[#f5ece0]/74">{item.detail}</p>
                 </div>
               ))}
             </div>
           </div>
 
           <div className="max-w-4xl">
-            <h5 className="text-sm font-semibold text-[#f5ece0]">
-              3. Bài học kinh nghiệm
-            </h5>
-
+            <h5 className="text-sm font-semibold text-[#f5ece0]">3. Bài học kinh nghiệm</h5>
             <p className="mt-2 text-sm text-[#f5ece0]/76">
               Thông qua dự án, nhóm rút ra một số bài học quan trọng:
             </p>
-
             <ul className="mt-2.5 space-y-2 text-sm leading-relaxed text-[#f5ece0]/80">
               {LESSONS_LEARNED.map((lesson) => (
                 <li key={lesson} className="flex items-start gap-2.5">
-                  <span
-                    className="mt-2 h-1 w-1 shrink-0 rounded-full bg-[#f5ece0]/50"
-                    aria-hidden="true"
-                  />
+                  <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-[#f5ece0]/50" />
                   <span>{lesson}</span>
                 </li>
               ))}
@@ -927,20 +792,17 @@ export function LessonFiveSection({
           </div>
         </section>
 
-        {/* VII. Kết luận & VIII. Minh chứng */}
         <section className="grid grid-cols-1 gap-10 border-t border-[#f5ece0]/14 pt-10 lg:grid-cols-12">
           <div className="lg:col-span-6">
             <h4 className="font-[family-name:var(--font-display)] text-lg font-semibold text-[#f5ece0] md:text-xl">
               VII. Kết luận
             </h4>
-
             <div className="mt-3 space-y-3 text-sm leading-relaxed text-[#f5ece0]/80">
               <p>
                 Dự án sáng tạo nội dung số với chủ đề &ldquo;Ứng dụng AI trong
                 học tập đại học&rdquo; giúp nhóm hiểu rõ hơn về quy trình xây
                 dựng và phát triển nội dung đa phương tiện.
               </p>
-
               <p>
                 Thông qua việc tạo bài viết, infographic và video ngắn, nhóm có
                 cơ hội rèn luyện kỹ năng nghiên cứu, viết nội dung, thiết kế
@@ -948,7 +810,6 @@ export function LessonFiveSection({
                 cũng giúp nhóm làm quen với những công cụ công nghệ phục vụ học
                 tập và làm việc trong môi trường số.
               </p>
-
               <p>
                 Nhóm nhận thấy rằng sáng tạo nội dung số không chỉ đơn giản là
                 tạo ra những sản phẩm đẹp mắt mà còn đòi hỏi khả năng truyền tải
@@ -964,20 +825,13 @@ export function LessonFiveSection({
             <h4 className="font-[family-name:var(--font-display)] text-lg font-semibold text-[#f5ece0] md:text-xl">
               VIII. Minh chứng và liên kết sản phẩm
             </h4>
-
             <ul className="mt-3 divide-y divide-[#f5ece0]/12 border-y border-[#f5ece0]/12 text-sm leading-relaxed text-[#f5ece0]/78">
               {EVIDENCE_ITEMS.map((item) => (
-                <li key={item} className="py-2.5">
-                  {item}
-                </li>
+                <li key={item} className="py-2.5">{item}</li>
               ))}
             </ul>
-
             <div className="mt-5">
-              <p className="text-xs font-semibold text-[#f5ece0]/85">
-                Tài liệu tham khảo
-              </p>
-
+              <p className="text-xs font-semibold text-[#f5ece0]/85">Tài liệu tham khảo</p>
               <ul className="mt-2.5 flex flex-wrap gap-x-6 gap-y-2 text-xs">
                 {REFERENCES.map((ref) => (
                   <li key={ref.label}>
@@ -997,13 +851,11 @@ export function LessonFiveSection({
           </div>
         </section>
 
-        {/* IX. Hình ảnh minh chứng thực hiện */}
         <section className="border-t border-[#f5ece0]/14 pt-10">
           <div className="flex flex-wrap items-baseline justify-between gap-3">
             <h4 className="font-[family-name:var(--font-display)] text-lg font-semibold text-[#f5ece0] md:text-xl">
               IX. Hình ảnh minh chứng thực hiện
             </h4>
-
             <span className="font-[family-name:var(--font-mono)] text-xs text-[#f5ece0]/55 tabular-nums">
               3 ảnh · Nhấn vào ảnh để phóng to
             </span>
@@ -1026,19 +878,10 @@ export function LessonFiveSection({
                       className="h-full w-full object-contain transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.03]"
                     />
                   </div>
-
                   <figcaption className="mt-3 border-b border-[#f5ece0]/12 pb-3">
-                    <p className="font-[family-name:var(--font-mono)] text-[11px] text-[#f5ece0]/55 tabular-nums">
-                      {item.label}
-                    </p>
-
-                    <p className="mt-1 font-[family-name:var(--font-display)] text-sm font-semibold text-[#f5ece0]">
-                      {item.title}
-                    </p>
-
-                    <p className="mt-1 text-xs leading-relaxed text-[#f5ece0]/72">
-                      {item.caption}
-                    </p>
+                    <p className="font-[family-name:var(--font-mono)] text-[11px] text-[#f5ece0]/55 tabular-nums">{item.label}</p>
+                    <p className="mt-1 font-[family-name:var(--font-display)] text-sm font-semibold text-[#f5ece0]">{item.title}</p>
+                    <p className="mt-1 text-xs leading-relaxed text-[#f5ece0]/72">{item.caption}</p>
                   </figcaption>
                 </button>
               </figure>
@@ -1047,7 +890,6 @@ export function LessonFiveSection({
         </section>
       </div>
 
-      {/* Unified Lightbox */}
       {activeLightboxItem && activeLightboxIndex !== null && (
         <div
           role="dialog"
@@ -1065,7 +907,6 @@ export function LessonFiveSection({
                 {activeLightboxItem.label} · {activeLightboxIndex + 1} /{' '}
                 {ALL_LIGHTBOX_ITEMS.length}
               </span>
-
               <button
                 type="button"
                 onClick={() => setActiveLightboxIndex(null)}
@@ -1082,7 +923,6 @@ export function LessonFiveSection({
                 alt={activeLightboxItem.alt}
                 className="max-h-[72vh] w-auto object-contain"
               />
-
               <button
                 type="button"
                 onClick={() =>
@@ -1096,7 +936,6 @@ export function LessonFiveSection({
               >
                 <ChevronLeft className="h-5 w-5" />
               </button>
-
               <button
                 type="button"
                 onClick={() =>
@@ -1115,7 +954,6 @@ export function LessonFiveSection({
               <p className="font-[family-name:var(--font-display)] text-lg font-semibold text-[#f5ece0]">
                 {activeLightboxItem.title}
               </p>
-
               <p className="mt-1 text-sm leading-relaxed text-[#f5ece0]/80">
                 {activeLightboxItem.caption}
               </p>
