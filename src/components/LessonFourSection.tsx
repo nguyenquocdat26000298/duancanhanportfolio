@@ -1,6 +1,8 @@
 import { ChevronLeft, ChevronRight, X } from 'lucide-react';
 import { useEffect, useState } from 'react';
 
+const BASE_URL = import.meta.env.BASE_URL;
+
 interface ToolDetail {
   id: string;
   tabLabel: string;
@@ -169,7 +171,7 @@ const EVIDENCE_IMAGES: EvidenceImage[] = [
     title: 'Trello – Bảng quản lý dự án',
     caption:
       'Bảng “Bài 4 - Bài tập 3 - Sử dụng công cụ hợp tác trực tuyến” với các cột Planned, In Progress và Done.',
-    image: '/assets/aistudio/image_f273608b.png',
+    image: `${BASE_URL}assets/aistudio/image_f273608b.png`,
     alt: 'Ảnh chụp bảng Trello Bài 4 - Bài tập 3 với các cột Planned, In Progress và Done',
   },
   {
@@ -178,7 +180,7 @@ const EVIDENCE_IMAGES: EvidenceImage[] = [
     title: 'Google Drive – Thư mục dùng chung',
     caption:
       'Thư mục “Bài tập 3” gồm 6 thư mục con từ 00_QUAN_LY_DU_AN đến 05_MINH_CHUNG_CONG_TAC.',
-    image: '/assets/aistudio/image_417bbc04.png',
+    image: `${BASE_URL}assets/aistudio/image_417bbc04.png`,
     alt: 'Ảnh chụp thư mục Google Drive Bài tập 3 và các thư mục dự án con',
   },
   {
@@ -187,7 +189,7 @@ const EVIDENCE_IMAGES: EvidenceImage[] = [
     title: 'Discord – Kênh trao đổi nhóm',
     caption:
       'Máy chủ QHT8_Nhóm 29, kênh #general hiển thị hoạt động của Nguyễn Quốc Đạt và các thành viên.',
-    image: '/assets/aistudio/image_cdc68bb1.png',
+    image: `${BASE_URL}assets/aistudio/image_cdc68bb1.png`,
     alt: 'Ảnh chụp máy chủ Discord QHT8_Nhóm 29 kênh general có Nguyễn Quốc Đạt',
   },
 ];
@@ -204,6 +206,7 @@ export function LessonFourSection() {
 
   useEffect(() => {
     if (activeImageIndex === null) return;
+
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') {
         setActiveImageIndex(null);
@@ -219,9 +222,11 @@ export function LessonFourSection() {
         );
       }
     };
+
     const prevOverflow = document.body.style.overflow;
     document.body.style.overflow = 'hidden';
     window.addEventListener('keydown', onKey);
+
     return () => {
       document.body.style.overflow = prevOverflow;
       window.removeEventListener('keydown', onKey);
@@ -230,8 +235,11 @@ export function LessonFourSection() {
 
   const activeTool =
     TOOL_DETAILS.find((t) => t.id === activeToolId) ?? TOOL_DETAILS[0];
+
   const activeEvidence =
-    activeImageIndex !== null ? EVIDENCE_IMAGES[activeImageIndex] ?? null : null;
+    activeImageIndex !== null
+      ? EVIDENCE_IMAGES[activeImageIndex] ?? null
+      : null;
 
   return (
     <article id="bai-4" className="scroll-mt-24 py-12">
@@ -240,6 +248,7 @@ export function LessonFourSection() {
         <p className="font-[family-name:var(--font-mono)] text-xs text-[#f5ece0]/52 tabular-nums">
           04.
         </p>
+
         <h3 className="mt-2 font-[family-name:var(--font-display)] text-2xl font-semibold tracking-[-0.02em] text-[#f5ece0] md:text-3xl">
           Bài 4: Giao tiếp và hợp tác số
         </h3>
@@ -259,6 +268,7 @@ export function LessonFourSection() {
           <h4 className="font-[family-name:var(--font-display)] text-lg font-semibold text-[#f5ece0] md:text-xl">
             II. Kết quả
           </h4>
+
           <p className="mt-3 text-sm font-medium text-[#f5ece0]/90">
             Báo cáo cá nhân — Ứng dụng công cụ hợp tác trực tuyến trong dự án
             nhóm
@@ -271,12 +281,14 @@ export function LessonFourSection() {
                 Nguyễn Quốc Đạt
               </dd>
             </div>
+
             <div>
               <dt className="text-xs text-[#f5ece0]/58">Nhóm</dt>
               <dd className="mt-1 font-[family-name:var(--font-mono)] text-xs font-medium text-[#f5ece0] tabular-nums md:text-sm">
                 Nhóm 1231231
               </dd>
             </div>
+
             <div>
               <dt className="text-xs text-[#f5ece0]/58">Công cụ sử dụng</dt>
               <dd className="mt-1 font-medium text-[#f5ece0]">
@@ -294,6 +306,7 @@ export function LessonFourSection() {
               sử dụng ba công cụ: Trello để quản lý nhiệm vụ, Google Drive để lưu
               trữ và chia sẻ tệp, và Discord để giao tiếp với các thành viên.
             </p>
+
             <p>
               Mục tiêu cá nhân là biết theo dõi công việc được giao, cập nhật
               tiến độ, đóng góp nội dung vào không gian làm việc chung, trao đổi
@@ -318,6 +331,7 @@ export function LessonFourSection() {
           >
             {TOOL_DETAILS.map((tool) => {
               const selected = tool.id === activeTool.id;
+
               return (
                 <button
                   key={tool.id}
@@ -341,6 +355,7 @@ export function LessonFourSection() {
             <h6 className="font-[family-name:var(--font-display)] text-lg font-semibold text-[#f5ece0]">
               {activeTool.title}
             </h6>
+
             <p className="mt-1 font-[family-name:var(--font-mono)] text-xs text-[#f5ece0]/60">
               {activeTool.role}
             </p>
@@ -349,6 +364,7 @@ export function LessonFourSection() {
               {activeTool.paragraphs.map((text) => (
                 <p key={text}>{text}</p>
               ))}
+
               <p className="border-t border-[#f5ece0]/12 pt-4 text-[#f5ece0]/78">
                 <span className="font-semibold text-[#f5ece0]">Hiệu quả:</span>{' '}
                 {activeTool.effectiveness}
@@ -363,6 +379,7 @@ export function LessonFourSection() {
             <h5 className="font-[family-name:var(--font-display)] text-base font-semibold text-[#f5ece0] md:text-lg">
               Hình ảnh minh chứng thực tế
             </h5>
+
             <span className="font-[family-name:var(--font-mono)] text-xs text-[#f5ece0]/55 tabular-nums">
               3 ảnh · Nhấn vào ảnh để phóng to
             </span>
@@ -385,13 +402,16 @@ export function LessonFourSection() {
                       className="h-full w-full object-contain transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.03]"
                     />
                   </div>
+
                   <figcaption className="mt-3 border-b border-[#f5ece0]/12 pb-3">
                     <p className="font-[family-name:var(--font-mono)] text-[11px] text-[#f5ece0]/55 tabular-nums">
                       {item.label}
                     </p>
+
                     <p className="mt-1 font-[family-name:var(--font-display)] text-sm font-semibold text-[#f5ece0]">
                       {item.title}
                     </p>
+
                     <p className="mt-1 text-xs leading-relaxed text-[#f5ece0]/72">
                       {item.caption}
                     </p>
@@ -407,6 +427,7 @@ export function LessonFourSection() {
           <h5 className="font-[family-name:var(--font-display)] text-base font-semibold text-[#f5ece0] md:text-lg">
             Nhật ký hoạt động cá nhân trong một tuần
           </h5>
+
           <p className="mt-2 max-w-4xl text-sm leading-relaxed text-[#f5ece0]/72">
             Quy trình làm việc một tuần theo các bước phối hợp bằng ba công cụ
             (cần điền ngày cụ thể và bổ sung ảnh lịch sử hoạt động thực tế nếu
@@ -423,6 +444,7 @@ export function LessonFourSection() {
                   <th className="py-3.5 pl-3">Kết quả / đầu ra</th>
                 </tr>
               </thead>
+
               <tbody className="divide-y divide-[#f5ece0]/12">
                 {WEEKLY_LOG.map((row) => (
                   <tr
@@ -432,12 +454,15 @@ export function LessonFourSection() {
                     <td className="py-3.5 pr-3 font-[family-name:var(--font-mono)] text-xs text-[#f5ece0]/88 whitespace-nowrap">
                       {row.day}
                     </td>
+
                     <td className="py-3.5 px-3 text-[#f5ece0]/82">
                       {row.activity}
                     </td>
+
                     <td className="py-3.5 px-3 font-[family-name:var(--font-mono)] text-xs text-[#f5ece0]/72">
                       {row.tool}
                     </td>
+
                     <td className="py-3.5 pl-3 text-[#f5ece0]/76">
                       {row.output}
                     </td>
@@ -454,12 +479,14 @@ export function LessonFourSection() {
             <h5 className="font-[family-name:var(--font-display)] text-base font-semibold text-[#f5ece0] md:text-lg">
               Phân tích hiệu quả đối với công việc cá nhân
             </h5>
+
             <div className="mt-4 grid grid-cols-1 gap-6 border-y border-[#f5ece0]/14 py-6 sm:grid-cols-2 lg:grid-cols-4">
               {PERSONAL_IMPACTS.map((item) => (
                 <div key={item.title}>
                   <p className="text-sm font-semibold text-[#f5ece0]">
                     {item.title}
                   </p>
+
                   <p className="mt-1.5 text-xs leading-relaxed text-[#f5ece0]/74">
                     {item.detail}
                   </p>
@@ -472,6 +499,7 @@ export function LessonFourSection() {
             <h5 className="font-[family-name:var(--font-display)] text-base font-semibold text-[#f5ece0] md:text-lg">
               Khó khăn và hướng khắc phục
             </h5>
+
             <div className="mt-4 w-full overflow-x-auto border-y border-[#f5ece0]/16">
               <table className="w-full min-w-[680px] border-collapse text-left text-sm">
                 <thead>
@@ -479,10 +507,13 @@ export function LessonFourSection() {
                     <th className="w-[30%] py-3.5 pr-3">
                       Khó khăn có thể gặp
                     </th>
-                    <th className="w-[42%] py-3.5 px-3">Cách giải quyết</th>
+                    <th className="w-[42%] py-3.5 px-3">
+                      Cách giải quyết
+                    </th>
                     <th className="py-3.5 pl-3">Kết quả mong đợi</th>
                   </tr>
                 </thead>
+
                 <tbody className="divide-y divide-[#f5ece0]/12">
                   {CHALLENGES.map((row) => (
                     <tr
@@ -492,9 +523,11 @@ export function LessonFourSection() {
                       <td className="py-3.5 pr-3 text-[#f5ece0]/86">
                         {row.issue}
                       </td>
+
                       <td className="py-3.5 px-3 text-[#f5ece0]/78">
                         {row.solution}
                       </td>
+
                       <td className="py-3.5 pl-3 text-[#f5ece0]/74">
                         {row.outcome}
                       </td>
@@ -512,6 +545,7 @@ export function LessonFourSection() {
             <h5 className="font-[family-name:var(--font-display)] text-base font-semibold text-[#f5ece0] md:text-lg">
               Kết luận và tự đánh giá
             </h5>
+
             <div className="mt-3 space-y-3 text-sm leading-relaxed text-[#f5ece0]/80">
               <p>
                 Qua việc sử dụng Trello, Google Drive và Discord, tôi nhận thấy
@@ -522,6 +556,7 @@ export function LessonFourSection() {
                 việc, phối hợp với thành viên khác và giảm sai sót trong quá
                 trình thực hiện dự án.
               </p>
+
               <p>
                 Tôi tự đánh giá rằng việc sử dụng công cụ trực tuyến giúp nâng
                 cao kỹ năng tổ chức công việc, giao tiếp và quản lý dữ liệu.
@@ -537,6 +572,7 @@ export function LessonFourSection() {
             <h5 className="font-[family-name:var(--font-display)] text-base font-semibold text-[#f5ece0] md:text-lg">
               Danh mục minh chứng đính kèm
             </h5>
+
             <ul className="mt-3 divide-y divide-[#f5ece0]/12 border-y border-[#f5ece0]/12 text-sm leading-relaxed text-[#f5ece0]/78">
               {EVIDENCE_LIST.map((item) => (
                 <li key={item} className="py-3">
@@ -544,6 +580,7 @@ export function LessonFourSection() {
                 </li>
               ))}
             </ul>
+
             <p className="mt-3 text-xs leading-relaxed text-[#f5ece0]/58">
               Lưu ý hoàn thiện trước khi nộp: nên bổ sung ảnh riêng có độ phân
               giải rõ cho từng công cụ (thẻ Trello có người phụ trách và lịch sử
@@ -553,6 +590,7 @@ export function LessonFourSection() {
           </div>
         </div>
       </div>
+
       {/* Evidence Lightbox */}
       {activeEvidence && activeImageIndex !== null && (
         <div
@@ -570,6 +608,7 @@ export function LessonFourSection() {
               <span className="font-[family-name:var(--font-mono)] text-xs text-[#f5ece0]/75 tabular-nums">
                 {activeEvidence.label} / 0{EVIDENCE_IMAGES.length}
               </span>
+
               <button
                 type="button"
                 onClick={() => setActiveImageIndex(null)}
@@ -619,6 +658,7 @@ export function LessonFourSection() {
               <p className="font-[family-name:var(--font-display)] text-lg font-semibold text-[#f5ece0]">
                 {activeEvidence.title}
               </p>
+
               <p className="mt-1 text-sm leading-relaxed text-[#f5ece0]/80">
                 {activeEvidence.caption}
               </p>
