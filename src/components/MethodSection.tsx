@@ -1,5 +1,13 @@
+
 import { ExternalLink, X } from 'lucide-react';
 import { useEffect, useState } from 'react';
+
+interface InfographicItem {
+  id: string;
+  index: string;
+  title: string;
+  image: string;
+}
 
 const BASE_URL = import.meta.env.BASE_URL;
 
@@ -17,26 +25,6 @@ const INFOGRAPHICS: InfographicItem[] = [
     image: `${BASE_URL}assets/aistudio/image_3a82545e.png`,
   },
 ];
-  id: string;
-  index: string;
-  title: string;
-  image: string;
-}
-
-const INFOGRAPHICS: InfographicItem[] = [
-  {
-    id: 'infographic-bai-5',
-    index: '01',
-    title: 'Infographic Bài 5',
-    image: '/assets/aistudio/image_64ae60e7.png',
-  },
-  {
-    id: 'infographic-bai-6',
-    index: '02',
-    title: 'Infographic Bài 6',
-    image: '/assets/aistudio/image_3a82545e.png',
-  },
-];
 
 const YOUTUBE_VIDEO_ID = 'x8b5ZPdh81E';
 const YOUTUBE_WATCH_URL = `https://www.youtube.com/watch?v=${YOUTUBE_VIDEO_ID}`;
@@ -45,16 +33,21 @@ const YOUTUBE_EMBED_URL = `https://www.youtube.com/embed/${YOUTUBE_VIDEO_ID}`;
 export function MethodSection() {
   const [activeInfographic, setActiveInfographic] =
     useState<InfographicItem | null>(null);
+
   const [failedImages, setFailedImages] = useState<Record<string, boolean>>({});
 
   useEffect(() => {
     if (!activeInfographic) return;
+
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') setActiveInfographic(null);
     };
+
     const prevOverflow = document.body.style.overflow;
     document.body.style.overflow = 'hidden';
+
     window.addEventListener('keydown', onKey);
+
     return () => {
       document.body.style.overflow = prevOverflow;
       window.removeEventListener('keydown', onKey);
@@ -76,7 +69,6 @@ export function MethodSection() {
         </h2>
       </div>
 
-      {/* Infographics row */}
       <div className="mt-12 grid grid-cols-1 gap-10 md:grid-cols-2 md:gap-12">
         {INFOGRAPHICS.map((item) => (
           <figure key={item.id} className="group flex flex-col">
@@ -84,6 +76,7 @@ export function MethodSection() {
               <span className="font-[family-name:var(--font-mono)] text-xs text-[#f5ece0]/55 tabular-nums">
                 {item.index}.
               </span>
+
               <figcaption className="font-[family-name:var(--font-display)] text-xl font-semibold tracking-[-0.015em] text-[#f5ece0] md:text-2xl">
                 {item.title}
               </figcaption>
@@ -100,25 +93,30 @@ export function MethodSection() {
                   src={item.image}
                   alt={item.title}
                   onError={() =>
-                    setFailedImages((prev) => ({ ...prev, [item.id]: true }))
+                    setFailedImages((prev) => ({
+                      ...prev,
+                      [item.id]: true,
+                    }))
                   }
                   className="h-full w-full object-contain transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.015]"
                 />
               ) : (
-                <span className="text-sm text-[#f5ece0]/65">{item.title}</span>
+                <span className="text-sm text-[#f5ece0]/65">
+                  {item.title}
+                </span>
               )}
             </button>
           </figure>
         ))}
       </div>
 
-      {/* Video Bài Tập Nhóm */}
       <div className="mt-20 border-t border-[#f5ece0]/15 pt-14">
         <div className="mb-6 flex flex-wrap items-baseline justify-between gap-4">
           <div className="flex items-baseline gap-3">
             <span className="font-[family-name:var(--font-mono)] text-xs text-[#f5ece0]/55 tabular-nums">
               03.
             </span>
+
             <h3 className="font-[family-name:var(--font-display)] text-xl font-semibold tracking-[-0.015em] text-[#f5ece0] md:text-2xl">
               Video Bài Tập Nhóm
             </h3>
@@ -147,7 +145,6 @@ export function MethodSection() {
         </div>
       </div>
 
-      {/* Enlarged infographic lightbox */}
       {activeInfographic && (
         <div
           role="dialog"
@@ -168,11 +165,13 @@ export function MethodSection() {
             >
               <X className="h-4 w-4" />
             </button>
+
             <img
               src={activeInfographic.image}
               alt={activeInfographic.title}
               className="max-h-[84vh] w-auto border border-[#f5ece0]/15 object-contain"
             />
+
             <p className="mt-3 font-[family-name:var(--font-display)] text-base font-medium text-[#f5ece0]">
               {activeInfographic.title}
             </p>
