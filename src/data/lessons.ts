@@ -17,6 +17,9 @@ export interface PracticeStep {
   image: string;
 }
 
+// Tự động lấy đường dẫn gốc phù hợp với GitHub Pages
+const BASE_URL = import.meta.env.BASE_URL;
+
 export const LESSON_ONE_OBJECTIVE =
   'Rèn luyện kỹ năng tạo, đổi tên, sao chép, di chuyển, xóa tệp tin và thư mục một cách thành thạo trên hệ điều hành Windows (có thể điều chỉnh cho macOS/Linux)';
 
@@ -26,119 +29,119 @@ export const LESSON_ONE_STEPS: PracticeStep[] = [
     title: 'Mở File Explorer (Windows + E)',
     caption:
       'Nhấn tổ hợp phím Windows + E để mở cửa sổ File Explorer (giao diện Home hiển thị Quick access và các tệp gần đây).',
-    image: '/assets/aistudio/image_07da6118.png',
+    image: `${BASE_URL}assets/aistudio/image_07da6118.png`,
   },
   {
     step: 2,
     title: 'Chọn ổ đĩa làm việc (D:)',
     caption:
       'Chọn ổ đĩa DU LIEU LAM VIEC (D:) trong mục This PC để bắt đầu tổ chức thư mục thực hành.',
-    image: '/assets/aistudio/image_d7662a31.png',
+    image: `${BASE_URL}assets/aistudio/image_d7662a31.png`,
   },
   {
     step: 3,
     title: 'Kiểm tra nội dung trong ổ D:',
     caption:
       'Mở ổ D: để quan sát các tệp tin và thư mục hiện có trước khi tạo thư mục thực hành mới.',
-    image: '/assets/aistudio/image_fd8c7f03.png',
+    image: `${BASE_URL}assets/aistudio/image_fd8c7f03.png`,
   },
   {
     step: 4,
     title: 'Tạo thư mục ThucHanh_NguyenQuocDat',
     caption:
       'Tạo thư mục mới đặt tên ThucHanh_NguyenQuocDat ngay trong ổ DU LIEU LAM VIEC (D:).',
-    image: '/assets/aistudio/image_60af2522.png',
+    image: `${BASE_URL}assets/aistudio/image_60af2522.png`,
   },
   {
     step: 5,
     title: 'Tạo mục GhiChu.txt',
     caption:
       'Mở thư mục ThucHanh_NguyenQuocDat và tạo mục mới đặt tên GhiChu.txt.',
-    image: '/assets/aistudio/image_7194a5a5.png',
+    image: `${BASE_URL}assets/aistudio/image_7194a5a5.png`,
   },
   {
     step: 6,
     title: 'Đổi tên thành GhiChuQuanTrong.txt',
     caption:
       'Đổi tên mục GhiChu.txt thành GhiChuQuanTrong.txt bằng chuột phải (Rename) hoặc phím F2.',
-    image: '/assets/aistudio/image_c90b936a.png',
+    image: `${BASE_URL}assets/aistudio/image_c90b936a.png`,
   },
   {
     step: 7,
     title: 'Tạo thư mục con TaiLieu',
     caption:
       'Bên trong GhiChuQuanTrong.txt, tạo thư mục con mới tên TaiLieu.',
-    image: '/assets/aistudio/image_2cac3e79.png',
+    image: `${BASE_URL}assets/aistudio/image_2cac3e79.png`,
   },
   {
     step: 8,
     title: 'Sao chép bằng tổ hợp phím Ctrl + C',
     caption:
       'Chọn GhiChuQuanTrong.txt trong ThucHanh_NguyenQuocDat và nhấn Ctrl + C để sao chép.',
-    image: '/assets/aistudio/image_95f753c9.png',
+    image: `${BASE_URL}assets/aistudio/image_95f753c9.png`,
   },
   {
     step: 9,
     title: 'Mở TaiLieu và nhấn Ctrl + V để dán',
     caption:
       'Đi vào thư mục TaiLieu (đang trống) rồi nhấn Ctrl + V để dán bản sao vừa chép.',
-    image: '/assets/aistudio/image_75ce9480.png',
+    image: `${BASE_URL}assets/aistudio/image_75ce9480.png`,
   },
   {
     step: 10,
     title: 'Hoàn tất sao chép vào TaiLieu',
     caption:
       'Mục GhiChuQuanTrong.txt đã xuất hiện bên trong thư mục TaiLieu trong khi bản gốc vẫn giữ nguyên.',
-    image: '/assets/aistudio/image_c0b21820.png',
+    image: `${BASE_URL}assets/aistudio/image_c0b21820.png`,
   },
   {
     step: 11,
     title: 'Cắt DiChuyen.txt bằng Ctrl + X',
     caption:
       'Quay lại ổ D:, chọn DiChuyen.txt và nhấn Ctrl + X để cắt chuẩn bị di chuyển sang vị trí mới.',
-    image: '/assets/aistudio/image_9cc2c85a.png',
+    image: `${BASE_URL}assets/aistudio/image_9cc2c85a.png`,
   },
   {
     step: 12,
     title: 'Dán DiChuyen.txt vào TaiLieu (Ctrl + V)',
     caption:
       'Mở lại thư mục TaiLieu và nhấn Ctrl + V — DiChuyen.txt được di chuyển vào cạnh GhiChuQuanTrong.txt.',
-    image: '/assets/aistudio/image_e0fd79af.png',
+    image: `${BASE_URL}assets/aistudio/image_e0fd79af.png`,
   },
   {
     step: 13,
     title: 'Xóa tạm thời bằng phím Delete',
     caption:
       'Chọn GhiChuQuanTrong.txt trong TaiLieu và nhấn Delete để xóa mục này vào Recycle Bin.',
-    image: '/assets/aistudio/image_0b47863d.png',
+    image: `${BASE_URL}assets/aistudio/image_0b47863d.png`,
   },
   {
     step: 14,
     title: 'Kiểm tra kết quả sau khi xóa tạm',
     caption:
       'GhiChuQuanTrong.txt đã được đưa vào Thùng rác, trong thư mục TaiLieu chỉ còn lại DiChuyen.txt.',
-    image: '/assets/aistudio/image_5a8000d4.png',
+    image: `${BASE_URL}assets/aistudio/image_5a8000d4.png`,
   },
   {
     step: 15,
     title: 'Xóa vĩnh viễn bằng Shift + Delete',
     caption:
       'Chọn DiChuyen.txt và nhấn tổ hợp phím Shift + Delete để xóa trực tiếp không qua Recycle Bin.',
-    image: '/assets/aistudio/image_37e2aac1.png',
+    image: `${BASE_URL}assets/aistudio/image_37e2aac1.png`,
   },
   {
     step: 16,
     title: 'Xác nhận hộp thoại xóa vĩnh viễn',
     caption:
       'Hộp thoại cảnh báo xuất hiện; chọn Yes để xác nhận xóa vĩnh viễn DiChuyen.txt.',
-    image: '/assets/aistudio/image_6c68e840.png',
+    image: `${BASE_URL}assets/aistudio/image_6c68e840.png`,
   },
   {
     step: 17,
     title: 'Khôi phục từ Recycle Bin (Restore)',
     caption:
       'Mở Recycle Bin, nhấp chuột phải vào GhiChuQuanTrong và chọn Restore để khôi phục về vị trí ban đầu.',
-    image: '/assets/aistudio/image_ca8f8d17.png',
+    image: `${BASE_URL}assets/aistudio/image_ca8f8d17.png`,
   },
 ];
 
