@@ -1040,8 +1040,7 @@ export function LessonFiveSection({
             </div>
           </div>
         </div>
-      )}
+            )}
     </article>
   );
 }
-```
